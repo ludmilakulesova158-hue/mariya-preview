@@ -4,6 +4,7 @@
 :root {
   --paper: #f9f3eb;
   --paper-soft: #ffffff;
+  --card-cream: #fcfaf6;
   --sand: #f1e7da;
   --ink: #1f1f1f;
   --ink-deep: #121212;
@@ -1104,7 +1105,7 @@ body.nav-open {
   padding-right: clamp(70px, 6vw, 88px);
   border: 1px solid var(--line);
   border-radius: var(--radius-xl);
-  background: var(--white);
+  background: var(--card-cream);
   color: var(--ink);
   text-decoration: none;
   box-shadow: 0 16px 34px -32px rgba(31, 31, 31, 0.32);
