@@ -815,6 +815,7 @@ body.nav-open {
   height: 100%;
   object-fit: cover;
   object-position: 62% center;
+  opacity: 0.1;
 }
 
 .hero__bg::before {
@@ -830,13 +831,7 @@ body.nav-open {
 }
 
 .hero__bg::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  background:
-    linear-gradient(90deg, rgba(253, 250, 246, 0.99) 0%, rgba(253, 250, 246, 0.96) 36%, rgba(253, 250, 246, 0.88) 60%, rgba(253, 250, 246, 0.82) 100%),
-    linear-gradient(0deg, rgba(253, 250, 246, 0.6) 0%, rgba(253, 250, 246, 0.2) 25%, rgba(253, 250, 246, 0) 50%);
+  content: none;
 }
 
 .hero__stamp {
@@ -2933,7 +2928,7 @@ body.nav-open {
   }
 
   .hero__bg::after {
-    background: linear-gradient(180deg, rgba(253, 250, 246, 0.98) 0%, rgba(253, 250, 246, 0.92) 45%, rgba(253, 250, 246, 0.85) 75%, rgba(253, 250, 246, 0.84) 100%);
+    content: none;
   }
 
   .hero__person {
