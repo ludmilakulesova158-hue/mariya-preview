@@ -797,7 +797,7 @@ body.nav-open {
   padding: 0;
   border-radius: var(--radius-2xl);
   overflow: clip;
-  background: var(--sand);
+  background: var(--paper);
   isolation: isolate;
   min-height: min(700px, calc(100svh - var(--header-h)));
 }
@@ -835,8 +835,8 @@ body.nav-open {
   inset: 0;
   z-index: 2;
   background:
-    linear-gradient(90deg, rgba(253, 250, 246, 0.99) 0%, rgba(253, 250, 246, 0.98) 36%, rgba(253, 250, 246, 0.8) 52%, rgba(253, 250, 246, 0.06) 74%),
-    linear-gradient(0deg, rgba(253, 250, 246, 0.7) 0%, rgba(253, 250, 246, 0) 26%);
+    linear-gradient(90deg, rgba(253, 250, 246, 0.99) 0%, rgba(253, 250, 246, 0.96) 36%, rgba(253, 250, 246, 0.88) 60%, rgba(253, 250, 246, 0.82) 100%),
+    linear-gradient(0deg, rgba(253, 250, 246, 0.6) 0%, rgba(253, 250, 246, 0.2) 25%, rgba(253, 250, 246, 0) 50%);
 }
 
 .hero__stamp {
@@ -2933,7 +2933,7 @@ body.nav-open {
   }
 
   .hero__bg::after {
-    background: linear-gradient(180deg, rgba(253, 250, 246, 0.97) 0%, rgba(253, 250, 246, 0.94) 48%, rgba(253, 250, 246, 0.6) 74%, rgba(253, 250, 246, 0.18) 100%);
+    background: linear-gradient(180deg, rgba(253, 250, 246, 0.98) 0%, rgba(253, 250, 246, 0.92) 45%, rgba(253, 250, 246, 0.85) 75%, rgba(253, 250, 246, 0.84) 100%);
   }
 
   .hero__person {
