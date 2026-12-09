@@ -850,14 +850,14 @@ body.nav-open {
 
 .hero__stamp--1 {
   top: -34px;
-  left: -48px;
+  left: -32%;
   width: 64%;
   opacity: 0.3;
   transform: rotate(-8deg);
 }
 
 .hero__stamp--2 {
-  right: -116px;
+  right: -32%;
   bottom: 54px;
   width: 64%;
   opacity: 0.3;
@@ -865,7 +865,7 @@ body.nav-open {
 }
 
 .hero__stamp--3 {
-  right: -68px;
+  right: -32%;
   top: 24%;
   width: 64%;
   opacity: 0.3;
@@ -2953,7 +2953,7 @@ body.nav-open {
 
   .hero__stamp--1 {
     top: -18px;
-    left: -20px;
+    left: -23%;
     width: 46%;
     opacity: 0.3;
   }
