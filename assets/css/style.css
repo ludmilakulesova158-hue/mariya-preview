@@ -852,23 +852,23 @@ body.nav-open {
   top: -34px;
   left: -48px;
   width: 64%;
-  opacity: 0.5;
+  opacity: 0.3;
   transform: rotate(-8deg);
 }
 
 .hero__stamp--2 {
-  right: -76px;
+  right: -116px;
   bottom: 54px;
-  width: 48%;
-  opacity: 0.62;
+  width: 64%;
+  opacity: 0.3;
   transform: rotate(10deg);
 }
 
 .hero__stamp--3 {
   right: -68px;
   top: 24%;
-  width: 38%;
-  opacity: 0.62;
+  width: 64%;
+  opacity: 0.3;
   transform: rotate(-6deg);
 }
 
@@ -2955,7 +2955,7 @@ body.nav-open {
     top: -18px;
     left: -20px;
     width: 46%;
-    opacity: 0.45;
+    opacity: 0.3;
   }
 
   /* Один размер текста на телефоне: не крупнее подзаголовка */
