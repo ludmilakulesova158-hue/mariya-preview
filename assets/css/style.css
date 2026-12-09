@@ -815,8 +815,8 @@ body.nav-open {
   height: 100%;
   object-fit: cover;
   object-position: 62% center;
-  opacity: 0.3;
-  filter: brightness(1.4) saturate(0.72) contrast(0.88);
+  opacity: 1;
+  filter: brightness(1.12) saturate(0.85) contrast(0.96);
 }
 
 .hero__bg::before {
@@ -832,7 +832,13 @@ body.nav-open {
 }
 
 .hero__bg::after {
-  content: none;
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    linear-gradient(90deg, rgba(249, 243, 235, 0.95) 0%, rgba(249, 243, 235, 0.82) 34%, rgba(249, 243, 235, 0.5) 58%, rgba(249, 243, 235, 0.22) 100%),
+    linear-gradient(0deg, rgba(249, 243, 235, 0.4) 0%, rgba(249, 243, 235, 0) 35%);
 }
 
 .hero__stamp {
@@ -1002,9 +1008,9 @@ body.nav-open {
   margin: 0;
   padding: 12px;
   border-radius: var(--radius-2xl);
-  background: rgba(255, 255, 255, 0.28);
-  border: 1px solid rgba(255, 255, 255, 0.75);
-  box-shadow: 0 30px 60px -34px rgba(31, 31, 31, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  background: rgba(30, 136, 199, 0.1);
+  border: 1px solid rgba(30, 136, 199, 0.28);
+  box-shadow: 0 30px 60px -34px rgba(30, 136, 199, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.7);
   -webkit-backdrop-filter: blur(14px) saturate(115%);
   backdrop-filter: blur(14px) saturate(115%);
 }
@@ -2929,7 +2935,9 @@ body.nav-open {
   }
 
   .hero__bg::after {
-    content: none;
+    content: "";
+    background:
+      linear-gradient(180deg, rgba(249, 243, 235, 0.96) 0%, rgba(249, 243, 235, 0.86) 38%, rgba(249, 243, 235, 0.35) 64%, rgba(249, 243, 235, 0.42) 100%);
   }
 
   .hero__person {
