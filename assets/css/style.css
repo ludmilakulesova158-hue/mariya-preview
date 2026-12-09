@@ -1747,6 +1747,33 @@ body.nav-open {
   color: var(--ink);
 }
 
+.prices__zone-line {
+  position: relative;
+  display: block;
+  padding-left: 14px;
+}
+
+.prices__zone-line + .prices__zone-line {
+  margin-top: 4px;
+}
+
+.prices__zone-line::before {
+  content: "";
+  position: absolute;
+  top: 0.55em;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--brand-blue);
+}
+
+.prices__zone-label {
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
 .prices__actions {
   display: flex;
   justify-content: center;
