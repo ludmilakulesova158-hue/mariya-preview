@@ -1637,9 +1637,9 @@ body.nav-open {
   position: relative;
   max-width: 1180px;
   margin: 0 auto;
-  border: 1px solid var(--line);
+  border: 1px solid var(--line-strong);
   border-radius: var(--radius-xl);
-  background: var(--paper);
+  background: var(--card-cream);
   overflow: hidden;
   box-shadow: 0 22px 45px -40px rgba(31, 31, 31, 0.35);
 }
@@ -1659,7 +1659,7 @@ body.nav-open {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1px;
-  background: var(--line);
+  background: var(--line-strong);
 }
 
 .prices__cell {
@@ -1668,7 +1668,7 @@ body.nav-open {
   gap: 10px;
   min-width: 0;
   padding: clamp(18px, 2vw, 26px) clamp(16px, 2vw, 24px);
-  background: var(--paper);
+  background: var(--card-cream);
 }
 
 .prices__label {
@@ -1716,7 +1716,7 @@ body.nav-open {
 }
 
 .prices__group {
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--line-strong);
 }
 
 .prices__group-title {
