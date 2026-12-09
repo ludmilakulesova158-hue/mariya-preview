@@ -857,7 +857,7 @@ body.nav-open {
 }
 
 .hero__stamp--2 {
-  right: -32%;
+  left: -32%;
   bottom: 54px;
   width: 64%;
   opacity: 0.3;
