@@ -837,7 +837,7 @@ body.nav-open {
 .hero__stamp {
   position: absolute;
   z-index: 2;
-  color: #ffffff;
+  color: var(--brand-blue);
   pointer-events: none;
   filter: drop-shadow(0 2px 6px rgba(31, 31, 31, 0.08));
 }
@@ -846,7 +846,7 @@ body.nav-open {
   top: -34px;
   left: -48px;
   width: 64%;
-  opacity: 0.14;
+  opacity: 0.06;
   transform: rotate(-8deg);
 }
 
@@ -854,7 +854,7 @@ body.nav-open {
   right: -56px;
   bottom: 54px;
   width: 48%;
-  opacity: 0.1;
+  opacity: 0.15;
   transform: rotate(10deg);
 }
 
@@ -862,7 +862,7 @@ body.nav-open {
   right: -68px;
   top: 24%;
   width: 38%;
-  opacity: 0.11;
+  opacity: 0.15;
   transform: rotate(-6deg);
 }
 
