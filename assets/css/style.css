@@ -851,10 +851,10 @@ body.nav-open {
 }
 
 .hero__stamp--2 {
-  right: -56px;
+  right: -76px;
   bottom: 54px;
   width: 48%;
-  opacity: 0.15;
+  opacity: 0.06;
   transform: rotate(10deg);
 }
 
@@ -862,7 +862,7 @@ body.nav-open {
   right: -68px;
   top: 24%;
   width: 38%;
-  opacity: 0.15;
+  opacity: 0.06;
   transform: rotate(-6deg);
 }
 
@@ -2947,7 +2947,7 @@ body.nav-open {
     top: -18px;
     left: -20px;
     width: 46%;
-    opacity: 0.12;
+    opacity: 0.06;
   }
 
   /* Один размер текста на телефоне: не крупнее подзаголовка */
