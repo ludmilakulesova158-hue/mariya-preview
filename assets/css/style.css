@@ -25,6 +25,7 @@
   --font-sans: "Manrope", "Segoe UI", Arial, sans-serif;
 
   --container: 1400px;
+  --content: 1180px;
   --gutter: clamp(20px, 5vw, 52px);
   --section-y: clamp(64px, 8vw, 128px);
   --head-gap: clamp(32px, 4vw, 52px);
@@ -178,6 +179,14 @@ figure {
   max-width: var(--container);
   margin-inline: auto;
   padding-inline: var(--gutter);
+}
+
+/* Готовые блоки: единая ширина контента 1180 px */
+.hero .hero__inner,
+#services > .container,
+#zones > .container,
+#prices > .container {
+  max-width: calc(var(--content) + 2 * var(--gutter));
 }
 
 .section {
@@ -793,7 +802,7 @@ body.nav-open {
    -------------------------------------------------------------------------- */
 .hero {
   position: relative;
-  margin: 0 clamp(8px, 1.1vw, 16px);
+  margin: 0;
   padding: 0;
   border-radius: var(--radius-2xl);
   overflow: clip;
@@ -2915,7 +2924,7 @@ body.nav-open {
 
 @media (max-width: 599px) {
   .hero {
-    margin: 0 8px;
+    margin: 0;
   }
 
   .brand__mark {
@@ -3153,7 +3162,7 @@ body.nav-open {
   }
 
   .hero__copy {
-    grid-column: 1 / span 6;
+    grid-column: 1 / span 7;
     align-self: stretch;
     max-width: none;
     height: 100%;
