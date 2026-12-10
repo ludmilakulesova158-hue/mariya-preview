@@ -836,6 +836,12 @@
   }
 }
 
+@media (max-width: 359px) {
+  .test-drive--wide .test-drive__text {
+    font-size: 0.94rem;
+  }
+}
+
 @media (max-width: 899px) {
   .procedure__grid {
     grid-template-columns: minmax(0, 1fr);
