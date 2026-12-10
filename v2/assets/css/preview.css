@@ -603,6 +603,19 @@
   gap: 10px;
 }
 
+.prices__included strong {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.prices__nowrap {
+  white-space: nowrap;
+}
+
+.prices__included--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .prices__tick {
   flex: none;
   width: 16px;
