@@ -622,16 +622,20 @@
   display: grid;
   grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
   gap: clamp(28px, 4vw, 56px);
-  align-items: start;
+  align-items: stretch;
 }
 
 .faq__aside {
   display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
   gap: 16px;
+  height: 100%;
 }
 
 .faq__media {
   margin: 0;
+  height: 100%;
+  min-height: 280px;
   border-radius: var(--radius-xl);
   overflow: hidden;
 }
@@ -688,13 +692,15 @@
 }
 
 .faq__q {
-  border: 1px solid var(--line);
   border-radius: 18px;
   background: var(--white);
+  box-shadow: 0 10px 24px -22px rgba(31, 31, 31, 0.45);
+  overflow: hidden;
 }
 
 .faq__q summary {
   display: flex;
+  background: transparent;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
@@ -739,8 +745,14 @@
     gap: 22px;
   }
 
+  .faq__aside {
+    height: auto;
+    grid-template-rows: auto;
+  }
+
   .faq__media {
-    height: 200px;
+    height: 220px;
+    min-height: 0;
   }
 
   .faq__q summary {
