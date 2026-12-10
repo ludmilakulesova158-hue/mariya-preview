@@ -1,0 +1,315 @@
+/* --------------------------------------------------------------------------
+   Меню предпросмотра: пункты без готовых страниц
+   -------------------------------------------------------------------------- */
+.nav__link--disabled {
+  cursor: default;
+}
+
+.nav__link--disabled:hover::after {
+  transform: scaleX(0);
+}
+
+.mobile-nav__list a[aria-disabled="true"] {
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   Тест-драйв и дополнительные услуги
+   -------------------------------------------------------------------------- */
+.test-drive > .container,
+.additional > .container {
+  max-width: calc(1180px + 2 * var(--gutter));
+}
+
+.test-drive {
+  padding-block: clamp(44px, 5.5vw, 80px);
+  background: var(--paper-soft);
+}
+
+.test-drive__card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 42%);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-2xl);
+  background: var(--card-cream);
+  overflow: hidden;
+}
+
+.test-drive__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+  padding: clamp(30px, 3.8vw, 48px) clamp(24px, 3.4vw, 44px) clamp(30px, 3.8vw, 48px) clamp(28px, 4.4vw, 56px);
+}
+
+.test-drive__copy {
+  min-width: 0;
+}
+
+.test-drive__actions {
+  margin-top: clamp(22px, 2.6vw, 30px);
+}
+
+.test-drive__label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--brand-blue);
+}
+
+.test-drive__label::before,
+.test-drive__label::after {
+  content: "";
+  width: 30px;
+  height: 1px;
+  flex: none;
+  background: currentColor;
+  opacity: 0.55;
+}
+
+.test-drive__title {
+  max-width: 16ch;
+  margin-top: clamp(14px, 1.6vw, 20px);
+  font-size: clamp(1.65rem, 1.7vw + 1.1rem, 2.55rem);
+  line-height: 1.12;
+  color: var(--accent);
+}
+
+.test-drive__text {
+  max-width: 46ch;
+  margin-top: 14px;
+  font-size: var(--text-lead);
+  line-height: 1.55;
+  font-weight: var(--weight-text);
+  color: var(--ink);
+}
+
+.test-drive__nowrap {
+  white-space: nowrap;
+}
+
+.test-drive__value {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.test-drive__btn {
+  flex: none;
+  background: transparent;
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.test-drive__btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.test-drive__media {
+  min-height: 500px;
+}
+
+.test-drive__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 58% 48%;
+  border-radius: 200px 0 0 200px;
+}
+
+@media (max-width: 899px) {
+  .test-drive__card {
+    grid-template-columns: 1fr;
+  }
+
+  .test-drive__body {
+    display: contents;
+  }
+
+  .test-drive__copy {
+    order: 1;
+    padding: clamp(26px, 4vw, 38px) clamp(22px, 4vw, 34px) 0;
+  }
+
+  .test-drive__media {
+    order: 2;
+    min-height: 0;
+    aspect-ratio: 3 / 2;
+  }
+
+  .test-drive__media img {
+    border-radius: 170px 170px 0 0;
+    object-position: 58% 46%;
+  }
+
+  .test-drive__actions {
+    order: 3;
+    margin-top: 0;
+    padding: 22px clamp(22px, 4vw, 34px) clamp(24px, 3vw, 30px);
+  }
+}
+
+.additional {
+  padding-block: clamp(44px, 5.5vw, 80px);
+  background: var(--paper);
+}
+
+.additional__head {
+  max-width: 1180px;
+  margin: 0 auto clamp(20px, 2.5vw, 28px);
+}
+
+.additional__title {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  color: var(--accent);
+}
+
+.additional__lead {
+  max-width: 56ch;
+  margin-top: 8px;
+  font-size: var(--text-lead);
+  line-height: 1.55;
+  font-weight: var(--weight-text);
+  color: var(--ink);
+}
+
+.additional__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.additional__card {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(22px, 2.6vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: var(--white);
+}
+
+.additional__card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.additional__card-title {
+  font-size: 1.3rem;
+  color: var(--accent);
+}
+
+.additional__card-btn {
+  flex: none;
+}
+
+.additional__text {
+  margin-top: 12px;
+  font-size: var(--text-body);
+  line-height: 1.4;
+  font-weight: var(--weight-text);
+  color: var(--ink);
+}
+
+.additional__badge {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: 14px;
+  padding: 6px 12px;
+  border: 1px solid rgba(30, 136, 199, 0.35);
+  border-radius: 999px;
+  background: rgba(30, 136, 199, 0.1);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.additional__card-btn {
+  flex: none;
+}
+
+.additional__cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+@media (max-width: 359px) {
+  .additional__card-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 599px) {
+  .test-drive__copy {
+    padding: 24px 22px 0;
+  }
+
+  .test-drive__title {
+    max-width: none;
+  }
+
+  .test-drive__media {
+    aspect-ratio: 4 / 3;
+  }
+
+  .test-drive__media img {
+    border-radius: 130px 130px 0 0;
+  }
+
+  .test-drive__actions {
+    padding: 22px 22px 26px;
+  }
+
+  .test-drive__btn {
+    width: 100%;
+  }
+
+  .additional__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 359px) {
+  .test-drive__btn {
+    padding-inline: 18px;
+    font-size: 0.9rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Версия 2: фон кабинета и полный портрет в рамке
+   -------------------------------------------------------------------------- */
+@media (min-width: 900px) {
+  .hero__photo {
+    height: 555px;
+    object-fit: contain;
+    object-position: center bottom;
+  }
+
+  .hero__frame {
+    width: fit-content;
+    max-width: 455px;
+  }
+}
+
+@media (max-width: 899px) {
+  .hero__bg {
+    display: none;
+  }
+}
