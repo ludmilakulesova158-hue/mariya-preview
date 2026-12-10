@@ -670,11 +670,11 @@
   width: 36px;
   height: 36px;
   color: var(--accent);
-  transition: opacity 0.24s var(--ease), transform 0.24s var(--ease);
+  transition: color 0.24s var(--ease), transform 0.24s var(--ease);
 }
 
 .faq__social-link:hover {
-  opacity: 0.82;
+  color: var(--brand-blue);
   transform: translateY(-1px);
 }
 
