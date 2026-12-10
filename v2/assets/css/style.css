@@ -913,15 +913,12 @@ body.nav-open {
 }
 
 .hero__title em {
-  display: inline-block;
-  margin-top: 0.06em;
   font-family: "Playfair Display", Georgia, serif;
   font-style: italic;
   font-weight: 600;
-  font-size: 1.02em;
-  line-height: 1;
+  font-size: 1em;
   letter-spacing: 0;
-  color: var(--brand-blue);
+  color: inherit;
 }
 
 .hero__lead {
