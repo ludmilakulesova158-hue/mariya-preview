@@ -110,13 +110,24 @@
   background: var(--white);
 }
 
+.additional__card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
 .additional__card-title {
   font-size: 1.3rem;
   color: var(--accent);
 }
 
+.additional__card-btn {
+  flex: none;
+}
+
 .additional__text {
-  margin-top: 10px;
+  margin-top: 12px;
   font-size: var(--text-body);
   line-height: 1.4;
   font-weight: var(--weight-text);
@@ -139,14 +150,21 @@
 }
 
 .additional__card-btn {
-  align-self: flex-start;
-  margin-top: auto;
+  flex: none;
 }
 
 .additional__cta {
   display: flex;
   justify-content: center;
   margin-top: 24px;
+}
+
+@media (max-width: 359px) {
+  .additional__card-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
 }
 
 @media (max-width: 599px) {
