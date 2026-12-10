@@ -322,6 +322,21 @@
   }
 }
 
+/* водяные знаки — каждый под своим углом */
+@media (min-width: 900px) {
+  .hero__stamp--1 {
+    transform: rotate(-16deg);
+  }
+
+  .hero__stamp--2 {
+    transform: rotate(19deg);
+  }
+
+  .hero__stamp--3 {
+    transform: rotate(-34deg);
+  }
+}
+
 @media (max-width: 899px) {
   .hero__bg {
     display: none;
