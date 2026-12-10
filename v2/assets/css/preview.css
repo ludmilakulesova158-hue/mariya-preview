@@ -372,7 +372,7 @@
   top: 0;
   right: 0;
   bottom: 0;
-  width: 60%;
+  width: min(60%, 600px);
   min-height: 0;
   height: auto;
   overflow: hidden;
@@ -383,7 +383,7 @@
   height: 100%;
   border-radius: 0;
   object-fit: cover;
-  object-position: 58% 50%;
+  object-position: 100% 50%;
   -webkit-mask-image: radial-gradient(85% 150% at 92% 50%, #000 78%, rgba(0, 0, 0, 0.55) 88%, transparent 97%);
   mask-image: radial-gradient(85% 150% at 92% 50%, #000 78%, rgba(0, 0, 0, 0.55) 88%, transparent 97%);
 }
