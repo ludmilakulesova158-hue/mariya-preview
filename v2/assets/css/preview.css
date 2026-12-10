@@ -327,3 +327,98 @@
     display: none;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Версия 2: компактный тест-драйв
+   -------------------------------------------------------------------------- */
+.test-drive--wide .test-drive__card {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 40%);
+  background: var(--card-cream);
+}
+
+.test-drive--wide .test-drive__body {
+  justify-content: center;
+  padding: clamp(26px, 2.8vw, 40px) clamp(24px, 3vw, 40px) clamp(26px, 2.8vw, 40px) clamp(28px, 3.6vw, 48px);
+}
+
+.test-drive--wide .test-drive__title {
+  max-width: 16ch;
+  margin-top: 12px;
+  font-size: clamp(1.45rem, 2.1vw, 2.05rem);
+  line-height: 1.12;
+}
+
+.test-drive--wide .test-drive__title em {
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.test-drive--wide .test-drive__text {
+  max-width: 44ch;
+  margin-top: 12px;
+}
+
+.test-drive--wide .test-drive__actions {
+  margin-top: clamp(18px, 2vw, 24px);
+}
+
+.test-drive--wide .test-drive__media {
+  position: relative;
+  overflow: hidden;
+  min-height: 0;
+  height: clamp(300px, 27vw, 380px);
+}
+
+.test-drive--wide .test-drive__media img {
+  position: relative;
+  z-index: 0;
+  height: 100%;
+  border-radius: 0;
+  object-fit: cover;
+  object-position: 50% 36%;
+}
+
+.test-drive--wide .test-drive__media::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  --arc: 420px;
+  left: calc(var(--arc) / -2 - 110px);
+  top: 50%;
+  width: var(--arc);
+  height: var(--arc);
+  transform: translateY(-50%);
+  border: 1px solid rgba(30, 136, 199, 0.45);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+@media (max-width: 899px) {
+  .test-drive--wide .test-drive__card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .test-drive--wide .test-drive__copy {
+    padding-bottom: 20px;
+  }
+
+  .test-drive--wide .test-drive__media {
+    height: 220px;
+    aspect-ratio: auto;
+  }
+
+  .test-drive--wide .test-drive__media img {
+    border-radius: 0;
+    object-position: 50% 40%;
+  }
+
+  .test-drive--wide .test-drive__media::before {
+    display: none;
+  }
+
+  .test-drive--wide .test-drive__title {
+    max-width: none;
+    font-size: clamp(1.35rem, 5.4vw, 1.7rem);
+  }
+}
