@@ -340,8 +340,9 @@
 
 .test-drive--wide .test-drive__body {
   justify-content: center;
+  margin-left: auto;
   width: 48%;
-  padding: 20px 0 20px clamp(26px, 3.2vw, 44px);
+  padding: 20px clamp(26px, 3.2vw, 44px) 20px 0;
 }
 
 .test-drive--wide .test-drive__title {
@@ -370,7 +371,8 @@
 .test-drive--wide .test-drive__media {
   position: absolute;
   top: 0;
-  right: 0;
+  left: 0;
+  right: auto;
   bottom: 0;
   width: min(60%, 600px);
   min-height: 0;
@@ -384,43 +386,16 @@
   border-radius: 0;
   object-fit: cover;
   object-position: 100% 50%;
+  transform: scaleX(-1);
   -webkit-mask-image: radial-gradient(85% 150% at 92% 50%, #000 78%, rgba(0, 0, 0, 0.55) 88%, transparent 97%);
   mask-image: radial-gradient(85% 150% at 92% 50%, #000 78%, rgba(0, 0, 0, 0.55) 88%, transparent 97%);
 }
 
-/* Зеркальный вариант: фото слева, контент справа */
-.test-drive--mirror .test-drive__body {
-  margin-left: auto;
-  padding: 20px clamp(26px, 3.2vw, 44px) 20px 0;
-}
-
-.test-drive--mirror .test-drive__media {
-  left: 0;
-  right: auto;
-}
-
-.test-drive--mirror .test-drive__media img {
-  transform: scaleX(-1);
-}
-
 @media (max-width: 899px) {
   .test-drive--wide .test-drive__body {
+    margin-left: 0;
     width: 100%;
     padding: 0;
-  }
-
-  .test-drive--mirror .test-drive__body {
-    margin-left: 0;
-    padding: 0;
-  }
-
-  .test-drive--mirror .test-drive__media {
-    left: auto;
-    right: auto;
-  }
-
-  .test-drive--mirror .test-drive__media img {
-    transform: none;
   }
 
   .test-drive--wide .test-drive__copy {
@@ -435,6 +410,7 @@
 
   .test-drive--wide .test-drive__media img {
     object-position: 58% 50%;
+    transform: none;
     -webkit-mask-image: none;
     mask-image: none;
   }
