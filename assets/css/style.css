@@ -3479,12 +3479,22 @@ body.nav-open {
   }
 }
 
-/* Телефон: тело крупнее, фото тянется вниз, плашка опускается вместе с ним */
+/* Телефон: фото показываем целиком, чуть шире колонки и ниже */
 @media (max-width: 599px) {
   .hero__photo {
-    aspect-ratio: 0.5;
-    object-fit: cover;
+    width: calc(100% + 30px);
+    max-width: none;
+    flex: none;
+    margin-left: -10px;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
     object-position: 50% 0;
+  }
+
+  .hero__actions {
+    padding-top: 0;
+    margin-top: 0;
   }
 }
 
