@@ -293,18 +293,32 @@
 }
 
 /* --------------------------------------------------------------------------
-   Версия 2: фон кабинета и полный портрет в рамке
+   Версия 2: первый вариант hero — тёплый интерьер и белое стекло
    -------------------------------------------------------------------------- */
 @media (min-width: 900px) {
-  .hero__photo {
-    height: 555px;
-    object-fit: contain;
-    object-position: center bottom;
+  .hero__bg img {
+    opacity: 1;
+    filter: none;
+  }
+
+  .hero__bg::after {
+    background:
+      linear-gradient(90deg, rgba(253, 250, 246, 0.99) 0%, rgba(253, 250, 246, 0.98) 36%, rgba(253, 250, 246, 0.8) 52%, rgba(253, 250, 246, 0.06) 74%),
+      linear-gradient(0deg, rgba(253, 250, 246, 0.7) 0%, rgba(253, 250, 246, 0) 26%);
   }
 
   .hero__frame {
     width: fit-content;
     max-width: 455px;
+    background: rgba(255, 255, 255, 0.28);
+    border-color: rgba(255, 255, 255, 0.75);
+    box-shadow: 0 30px 60px -34px rgba(31, 31, 31, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  }
+
+  .hero__photo {
+    height: 555px;
+    object-fit: contain;
+    object-position: center bottom;
   }
 }
 
