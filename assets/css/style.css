@@ -3183,8 +3183,8 @@ body.nav-open {
   .hero__photo {
     width: 100%;
     height: 555px;
-    object-fit: contain;
-    object-position: center bottom;
+    object-fit: cover;
+    object-position: center 40%;
   }
 
   .hero__title {
