@@ -338,6 +338,16 @@
   background: var(--card-cream);
 }
 
+/* метка без линий, по левому краю с заголовком */
+.test-drive--wide .test-drive__label {
+  display: block;
+}
+
+.test-drive--wide .test-drive__label::before,
+.test-drive--wide .test-drive__label::after {
+  content: none;
+}
+
 .test-drive--wide .test-drive__body {
   justify-content: center;
   margin-left: auto;
