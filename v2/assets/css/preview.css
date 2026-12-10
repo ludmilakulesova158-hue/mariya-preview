@@ -430,7 +430,7 @@
    Как проходит процедура
    -------------------------------------------------------------------------- */
 .procedure {
-  background: var(--paper-soft);
+  background: var(--sand);
 }
 
 .procedure .container {
@@ -471,13 +471,14 @@
   list-style: none;
   display: grid;
   gap: 14px;
+  max-width: 500px;
 }
 
 .procedure__step {
   position: relative;
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 32px;
   min-height: 92px;
   padding: 16px 26px 16px 22px;
   border: 1px solid var(--line);
