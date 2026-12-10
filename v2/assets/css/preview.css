@@ -345,6 +345,7 @@
 }
 
 .test-drive--wide .test-drive__title {
+  max-width: none;
   margin-top: 8px;
   font-size: clamp(1.25rem, 1.55vw, 1.62rem);
   line-height: 1.12;
