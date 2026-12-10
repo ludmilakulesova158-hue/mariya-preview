@@ -27,6 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=130">
+  <link rel="stylesheet" href="assets/css/preview.css?v=2">
 
 </head>
 <body>
@@ -41,9 +42,9 @@
       </a>
 
             <nav class="nav" aria-label="Основная навигация">
-        <a class="nav__link nav__link--disabled" aria-disabled="true">Косметология</a>
-        <a class="nav__link nav__link--disabled" aria-disabled="true">Электроэпиляция</a>
-        <a class="nav__link nav__link--disabled" aria-disabled="true">Обучение</a>
+        <a class="nav__link" href="#cosmetology-card">Косметология</a>
+        <a class="nav__link" href="#zones">Электроэпиляция</a>
+        <a class="nav__link" href="#training-card">Обучение</a>
         <a class="nav__link" href="#prices">Цены</a>
         <a class="nav__link nav__link--disabled" aria-disabled="true">Контакты</a>
       </nav>
@@ -80,8 +81,8 @@
       <a class="mobile-nav__link--disabled" aria-disabled="true">Кому подходит <span>02</span></a>
       <a href="#prices">Цены <span>03</span></a>
       <a class="mobile-nav__link--disabled" aria-disabled="true">До и&nbsp;после <span>04</span></a>
-      <a class="mobile-nav__link--disabled" aria-disabled="true">Косметология <span>05</span></a>
-      <a class="mobile-nav__link--disabled" aria-disabled="true">Обучение <span>06</span></a>
+      <a href="#cosmetology-card">Косметология <span>05</span></a>
+      <a href="#training-card">Обучение <span>06</span></a>
       <a class="mobile-nav__link--disabled" aria-disabled="true">О Марии <span>07</span></a>
       <a class="mobile-nav__link--disabled" aria-disabled="true">Контакты <span>08</span></a>
     </nav>
@@ -136,7 +137,7 @@
               Записаться на&nbsp;консультацию
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13.5 6.5 19 12l-5.5 5.5"/></svg>
             </a>
-            <a class="btn btn--ghost" href="#prices">Выбрать услугу</a>
+            <a class="btn btn--ghost" href="#prices">Смотреть цены</a>
           </div>
         </div>
 
@@ -183,50 +184,10 @@
     <!-- ============================================================
          02. НАПРАВЛЕНИЯ + ЦИФРЫ
          ============================================================ -->
-    <section class="section directions" id="services">
-      <div class="container">
-        <div class="directions__head">
-          <h2 class="directions__title">Все услуги</h2>
-          <p class="directions__sub">Более 20 услуг в прайсе</p>
-        </div>
-
-        <div class="directions__grid">
-          <a class="direction" href="#cosmetology">
-            <h3 class="direction__title">Косметология</h3>
-            <p class="direction__text">Чистки, пилинги, массаж лица и уходовые комплексы. Подбор по типу кожи, без навязанных курсов.</p>
-            <span class="direction__badge">−20 % на первый визит</span>
-            <span class="direction__arrow" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13.5 6.5 19 12l-5.5 5.5"/></svg>
-            </span>
-          </a>
-
-          <a class="direction direction--accent" href="#prices">
-            <h3 class="direction__title">Электроэпиляция</h3>
-            <p class="direction__text">Единственный метод, который берёт седые и светлые волосы. Курс, интервал 4–6 недель.</p>
-            <span class="direction__badge">Тест-драйв 650 ₽ · 30 минут</span>
-            <span class="direction__arrow" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13.5 6.5 19 12l-5.5 5.5"/></svg>
-            </span>
-          </a>
-
-          <a class="direction" href="#training">
-            <h3 class="direction__title">Обучение</h3>
-            <p class="direction__text">Эстетическая косметология для специалистов без медицинского образования. Практика в кабинете.</p>
-            <span class="direction__arrow" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13.5 6.5 19 12l-5.5 5.5"/></svg>
-            </span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         03. ЗОНЫ И ВРЕМЯ
-         ============================================================ -->
     <section class="section zones" id="zones">
       <div class="container">
         <div class="zones__head">
-          <h2 class="zones__title">Сколько времени занимает процедура</h2>
+          <h2 class="zones__title">Сколько времени занимает электроэпиляция</h2>
           <p class="zones__sub">Время зависит от зоны и густоты волос. Ниже — средние цифры, точное время мастер определяет на консультации.</p>
         </div>
 
@@ -273,7 +234,7 @@
       <div class="container">
         <div class="prices__head">
           <div>
-            <h2 class="prices__title">Цены процедуры</h2>
+            <h2 class="prices__title">Цены электроэпиляции</h2>
             <p class="prices__lead">Стоимость электроэпиляции считается по&nbsp;минутам.</p>
           </div>
         </div>
@@ -326,6 +287,42 @@
         </div>
       </div>
     </section>
+
+      <section class="test-drive" id="test-drive">
+        <div class="container">
+          <div class="test-drive__panel">
+            <div>
+              <p class="test-drive__label">Электроэпиляция</p>
+              <h2 class="test-drive__title">Тест-драйв</h2>
+              <p class="test-drive__meta">30&nbsp;минут · 650&nbsp;₽</p>
+            </div>
+            <a class="btn btn--sand" href="https://dikidi.net/2002805" target="_blank" rel="noopener">Записаться на&nbsp;тест-драйв</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="additional" id="additional">
+        <div class="container">
+          <div class="additional__head">
+            <h2 class="additional__title">Дополнительно</h2>
+            <p class="additional__lead">Косметология и обучение — помимо электроэпиляции.</p>
+          </div>
+          <div class="additional__grid">
+            <article class="additional__card" id="cosmetology-card">
+              <h3 class="additional__card-title">Косметология</h3>
+              <p class="additional__text">Чистки, пилинги, массаж лица и&nbsp;уходовые комплексы. Подбор по&nbsp;типу кожи, без&nbsp;навязанных курсов.</p>
+              <span class="additional__badge">−20&nbsp;% на&nbsp;первый визит</span>
+            </article>
+            <article class="additional__card" id="training-card">
+              <h3 class="additional__card-title">Обучение</h3>
+              <p class="additional__text">Эстетическая косметология для&nbsp;специалистов без&nbsp;медицинского образования. Практика в&nbsp;кабинете.</p>
+            </article>
+          </div>
+          <div class="additional__cta">
+            <a class="btn btn--ghost" href="https://dikidi.net/2002805" target="_blank" rel="noopener">Записаться на&nbsp;консультацию</a>
+          </div>
+        </div>
+      </section>
     </main>
 
   <script src="assets/js/app.js?v=5" defer></script>
