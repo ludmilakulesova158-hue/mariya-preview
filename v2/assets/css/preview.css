@@ -473,9 +473,10 @@
 
 .procedure__step {
   display: grid;
+  align-items: center;
   grid-template-columns: 46px minmax(0, 1fr);
   gap: 18px;
-  padding-block: clamp(16px, 1.9vw, 22px);
+  padding-block: clamp(12px, 1.2vw, 16px);
   border-top: 1px solid var(--line);
 }
 
@@ -501,33 +502,34 @@
   color: var(--accent);
 }
 
-.procedure__text {
-  margin-top: 6px;
-  font-size: var(--text-body);
-  line-height: 1.4;
-  font-weight: var(--weight-text);
-  color: var(--ink);
-}
-
 .procedure__main {
   display: grid;
   gap: clamp(18px, 2.2vw, 26px);
 }
 
+.procedure__side {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  width: 420px;
+  max-width: 100%;
+  margin-inline: auto;
+}
+
 .procedure__photo {
   margin: 0;
-  border-radius: var(--radius-xl);
-  overflow: hidden;
-  background: var(--card-cream);
-  align-self: start;
+  width: 100%;
 }
 
 .procedure__photo img {
   display: block;
   width: 100%;
   height: auto;
-  object-fit: contain;
-  object-position: 50% 100%;
+}
+
+.procedure__ask {
+  width: 63%;
+  margin-inline: auto;
 }
 
 .procedure__facts {
@@ -572,58 +574,6 @@
   color: var(--ink);
 }
 
-.procedure__faq {
-  display: grid;
-  gap: 10px;
-  max-width: 860px;
-  margin-top: clamp(22px, 2.8vw, 36px);
-}
-
-.procedure__q {
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--white);
-}
-
-.procedure__q summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 15px 20px;
-  font-size: 1rem;
-  font-weight: 600;
-  line-height: 1.3;
-  color: var(--accent);
-  cursor: pointer;
-  list-style: none;
-}
-
-.procedure__q summary::-webkit-details-marker {
-  display: none;
-}
-
-.procedure__q summary::after {
-  content: "+";
-  flex: none;
-  font-size: 1.2rem;
-  line-height: 1;
-  color: var(--brand-blue);
-}
-
-.procedure__q[open] summary::after {
-  content: "−";
-}
-
-.procedure__q p {
-  margin: 0;
-  padding: 0 20px 16px;
-  font-size: var(--text-body);
-  line-height: 1.45;
-  font-weight: var(--weight-text);
-  color: var(--ink);
-}
-
 @media (max-width: 899px) {
   .procedure__grid {
     grid-template-columns: minmax(0, 1fr);
@@ -633,6 +583,7 @@
   .procedure__step {
     grid-template-columns: 40px minmax(0, 1fr);
     gap: 14px;
+    padding-block: 16px;
   }
 
   .procedure__num {
@@ -641,18 +592,8 @@
     font-size: 0.84rem;
   }
 
-  .procedure__photo {
+  .procedure__side {
     width: 100%;
-    max-width: 400px;
-    margin-inline: auto;
-  }
-
-  .procedure__q summary {
-    padding: 14px 16px;
-    font-size: 0.96rem;
-  }
-
-  .procedure__q p {
-    padding: 0 16px 14px;
+    max-width: 440px;
   }
 }
