@@ -853,15 +853,15 @@ body.nav-open {
   position: absolute;
   z-index: 2;
   color: #ffffff;
+  opacity: 0.18;
   pointer-events: none;
-  filter: drop-shadow(0 0 16px rgba(255, 255, 255, 0.45));
 }
 
 .hero__stamp--1 {
   top: -34px;
   left: -32%;
   width: 64%;
-  opacity: 0.3;
+  opacity: 0.18;
   transform: rotate(-8deg);
 }
 
@@ -869,7 +869,7 @@ body.nav-open {
   left: -32%;
   bottom: 54px;
   width: 64%;
-  opacity: 0.3;
+  opacity: 0.18;
   transform: rotate(10deg);
 }
 
@@ -877,7 +877,7 @@ body.nav-open {
   right: -32%;
   top: 24%;
   width: 64%;
-  opacity: 0.3;
+  opacity: 0.18;
   transform: rotate(-6deg);
 }
 
@@ -2961,7 +2961,7 @@ body.nav-open {
     top: -18px;
     left: -23%;
     width: 46%;
-    opacity: 0.3;
+    opacity: 0.18;
   }
 
   /* Один размер текста на телефоне: не крупнее подзаголовка */
