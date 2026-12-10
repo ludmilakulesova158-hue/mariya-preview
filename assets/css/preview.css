@@ -168,9 +168,7 @@
 }
 
 .additional__title {
-  font-size: clamp(1.5rem, 3.4vw, 2.9rem);
-  line-height: 1.12;
-  letter-spacing: -0.02em;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
   color: var(--accent);
 }
 
@@ -291,46 +289,5 @@
   .test-drive__btn {
     padding-inline: 18px;
     font-size: 0.9rem;
-  }
-}
-
-/* --------------------------------------------------------------------------
-   Телефон: список фактов во всю ширину, портрет — под ним
-   -------------------------------------------------------------------------- */
-@media (max-width: 599px) {
-  .hero__inner {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas:
-      "title"
-      "lead"
-      "points"
-      "actions"
-      "figure";
-    gap: 16px;
-  }
-
-  .hero__actions {
-    margin-top: 6px;
-  }
-
-  .hero__frame {
-    width: min(340px, 88%);
-    margin: 4px auto 0;
-  }
-
-  .hero__photo {
-    width: 100%;
-    height: auto;
-    margin-left: 0;
-    object-fit: contain;
-    object-position: 50% 0;
-  }
-
-  .hero__person {
-    left: 12px;
-    right: 12px;
-    bottom: 16px;
-    width: auto;
-    max-width: none;
   }
 }
