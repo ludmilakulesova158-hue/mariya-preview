@@ -333,6 +333,7 @@
   }
 
   .hero__stamp--3 {
+    right: calc(-32% - 20px);
     transform: rotate(-34deg);
   }
 }
