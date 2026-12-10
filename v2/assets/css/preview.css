@@ -425,3 +425,207 @@
     font-size: 1.02rem;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Как проходит процедура
+   -------------------------------------------------------------------------- */
+.procedure {
+  background: var(--paper-soft);
+}
+
+.procedure .container {
+  max-width: calc(1180px + 2 * var(--gutter));
+}
+
+.procedure__head {
+  max-width: 760px;
+}
+
+.procedure__title {
+  font-size: clamp(1.5rem, 3.4vw, 2.9rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+}
+
+.procedure__lead {
+  max-width: 62ch;
+  margin-top: 12px;
+  font-size: var(--text-lead);
+  line-height: 1.55;
+  font-weight: var(--weight-text);
+  color: var(--ink);
+}
+
+.procedure__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(28px, 4vw, 56px);
+  align-items: start;
+  margin-top: clamp(24px, 3vw, 40px);
+}
+
+.procedure__steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.procedure__step {
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr);
+  gap: 18px;
+  padding-block: clamp(16px, 1.9vw, 22px);
+  border-top: 1px solid var(--line);
+}
+
+.procedure__step:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.procedure__num {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: rgba(30, 136, 199, 0.1);
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.procedure__step-title {
+  font-size: 1.06rem;
+  color: var(--accent);
+}
+
+.procedure__text {
+  margin-top: 6px;
+  font-size: var(--text-body);
+  line-height: 1.4;
+  font-weight: var(--weight-text);
+  color: var(--ink);
+}
+
+.procedure__facts {
+  padding: clamp(20px, 2.6vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: var(--card-cream);
+}
+
+.procedure__facts-title {
+  font-size: 1.05rem;
+  color: var(--accent);
+}
+
+.procedure__facts-list {
+  margin: 0;
+}
+
+.procedure__fact {
+  padding-block: 13px;
+  border-top: 1px solid var(--line);
+}
+
+.procedure__fact:first-child {
+  padding-top: 12px;
+  border-top: 0;
+}
+
+.procedure__fact dt {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.procedure__fact dd {
+  margin: 6px 0 0;
+  font-size: var(--text-body);
+  line-height: 1.45;
+  font-weight: var(--weight-text);
+  color: var(--ink);
+}
+
+.procedure__faq {
+  display: grid;
+  gap: 10px;
+  max-width: 860px;
+  margin-top: clamp(22px, 2.8vw, 36px);
+}
+
+.procedure__q {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--white);
+}
+
+.procedure__q summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--accent);
+  cursor: pointer;
+  list-style: none;
+}
+
+.procedure__q summary::-webkit-details-marker {
+  display: none;
+}
+
+.procedure__q summary::after {
+  content: "+";
+  flex: none;
+  font-size: 1.2rem;
+  line-height: 1;
+  color: var(--brand-blue);
+}
+
+.procedure__q[open] summary::after {
+  content: "−";
+}
+
+.procedure__q p {
+  margin: 0;
+  padding: 0 20px 16px;
+  font-size: var(--text-body);
+  line-height: 1.45;
+  font-weight: var(--weight-text);
+  color: var(--ink);
+}
+
+@media (max-width: 899px) {
+  .procedure__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .procedure__step {
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .procedure__num {
+    width: 40px;
+    height: 40px;
+    font-size: 0.84rem;
+  }
+
+  .procedure__q summary {
+    padding: 14px 16px;
+    font-size: 0.96rem;
+  }
+
+  .procedure__q p {
+    padding: 0 16px 14px;
+  }
+}
