@@ -686,11 +686,6 @@
   color: var(--ink);
 }
 
-/* в v2 знаки на панели процедуры скрыты */
-.procedure__stamp {
-  display: none;
-}
-
 .faq__note-social {
   display: flex;
   gap: 10px;
@@ -863,35 +858,6 @@
   }
 }
 
-@media (max-width: 899px) {
-  .procedure__grid {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 24px;
-  }
-
-  .procedure__step {
-    min-height: 80px;
-    gap: 16px;
-    padding: 14px 18px;
-    border-radius: 22px;
-  }
-
-  .procedure__num {
-    width: 46px;
-    height: 46px;
-    font-size: 0.86rem;
-  }
-
-  .procedure__side {
-    width: 100%;
-    max-width: 440px;
-  }
-
-  .procedure__photo {
-    margin-top: 0;
-  }
-}
-
 /* --------------------------------------------------------------------------
    Версия 3: фото процедуры — по правому краю сетки, на панели
    -------------------------------------------------------------------------- */
@@ -973,4 +939,33 @@
 .procedure__ask {
   width: 63%;
   margin-inline: auto;
+}
+
+@media (max-width: 899px) {
+  .procedure__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .procedure__step {
+    min-height: 80px;
+    gap: 16px;
+    padding: 14px 18px;
+    border-radius: 22px;
+  }
+
+  .procedure__num {
+    width: 46px;
+    height: 46px;
+    font-size: 0.86rem;
+  }
+
+  .procedure__side {
+    width: 100%;
+    max-width: 440px;
+  }
+
+  .procedure__photo {
+    margin-top: 0;
+  }
 }

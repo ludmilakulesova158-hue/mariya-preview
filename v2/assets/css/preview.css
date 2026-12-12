@@ -686,11 +686,6 @@
   color: var(--ink);
 }
 
-/* в v2 знаки на панели процедуры скрыты */
-.procedure__stamp {
-  display: none;
-}
-
 .faq__note-social {
   display: flex;
   gap: 10px;
@@ -861,6 +856,89 @@
   .test-drive--wide .test-drive__text {
     font-size: 0.94rem;
   }
+}
+
+/* --------------------------------------------------------------------------
+   Версия 3: фото процедуры — по правому краю сетки, на панели
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 899px) {
+  .procedure__side {
+    width: 100%;
+  }
+
+  .procedure__photo {
+    height: 340px;
+    border-radius: 26px;
+  }
+}
+
+@media (max-width: 599px) {
+  .procedure__photo {
+    height: 300px;
+  }
+}
+
+.procedure__side {
+  width: min(480px, 100%);
+  margin-left: auto;
+  margin-right: 0;
+  justify-items: stretch;
+}
+
+.procedure__photo {
+  position: relative;
+  width: 100%;
+  height: clamp(420px, 40vw, 560px);
+  margin: 0;
+  padding-bottom: 16px;
+  border-radius: 32px;
+  background: #f7efe3;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.procedure__stamp {
+  display: block;
+  position: absolute;
+  width: 44%;
+  color: #ffffff;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.procedure__stamp--1 {
+  top: 250px;
+  right: -70px;
+  transform: rotate(-28deg);
+}
+
+.procedure__stamp--2 {
+  top: -30px;
+  left: -30px;
+  transform: rotate(14deg);
+  width: 40%;
+}
+
+.procedure__side {
+  position: relative;
+}
+
+.procedure__photo img {
+  position: relative;
+  z-index: 1;
+  width: auto;
+  height: calc(100% - 30px);
+  max-width: calc(100% - 34px);
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+.procedure__ask {
+  width: 63%;
+  margin-inline: auto;
 }
 
 @media (max-width: 899px) {
