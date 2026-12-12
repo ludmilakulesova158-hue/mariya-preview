@@ -686,6 +686,11 @@
   color: var(--ink);
 }
 
+/* в v2 знаки на панели процедуры скрыты */
+.procedure__stamp {
+  display: none;
+}
+
 .faq__note-social {
   display: flex;
   gap: 10px;

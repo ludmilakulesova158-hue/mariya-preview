@@ -686,6 +686,11 @@
   color: var(--ink);
 }
 
+/* в v2 знаки на панели процедуры скрыты */
+.procedure__stamp {
+  display: none;
+}
+
 .faq__note-social {
   display: flex;
   gap: 10px;
@@ -929,29 +934,30 @@
   justify-content: center;
 }
 
-.procedure__photo::before {
-  content: "";
+.procedure__stamp {
+  display: block;
   position: absolute;
-  right: -10px;
-  top: 20px;
-  width: 225px;
-  height: 470px;
-  border-radius: 50%;
-  background: rgba(30, 136, 199, 0.11);
-  transform: rotate(-34deg);
+  width: 44%;
+  color: #ffffff;
+  opacity: 0.4;
+  pointer-events: none;
 }
 
-.procedure__photo::after {
-  content: "";
-  position: absolute;
-  left: -120px;
-  top: 60px;
-  width: 255px;
-  height: 430px;
-  border-radius: 50%;
-  border: 1px solid rgba(30, 136, 199, 0.38);
-  transform: rotate(-30deg);
-  pointer-events: none;
+.procedure__stamp--1 {
+  top: -26px;
+  right: -22px;
+  transform: rotate(-14deg);
+}
+
+.procedure__stamp--2 {
+  top: -30px;
+  left: -30px;
+  transform: rotate(14deg);
+  width: 40%;
+}
+
+.procedure__side {
+  position: relative;
 }
 
 .procedure__photo img {
