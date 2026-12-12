@@ -905,7 +905,7 @@
   position: absolute;
   width: 44%;
   color: #ffffff;
-  opacity: 0.4;
+  opacity: 0.26;
   pointer-events: none;
 }
 
@@ -916,8 +916,8 @@
 }
 
 .procedure__stamp--2 {
-  top: -30px;
-  left: -30px;
+  top: 26px;
+  left: -34px;
   transform: rotate(14deg);
   width: 40%;
 }
