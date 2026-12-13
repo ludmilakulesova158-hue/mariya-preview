@@ -1345,6 +1345,8 @@
 
 .foot__col {
   grid-area: 2 / 2 / 4 / 3;
+  justify-self: end;
+  text-align: right;
 }
 
 .foot__person {
@@ -1402,6 +1404,8 @@
   }
 
   .foot__col {
+    justify-self: start;
+    text-align: left;
     margin-top: 16px;
   }
 
