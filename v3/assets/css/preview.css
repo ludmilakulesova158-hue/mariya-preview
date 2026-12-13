@@ -1320,7 +1320,7 @@
 /* логотип по высоте равен двум строкам текста справа от него */
 .foot__brand {
   position: relative;
-  padding-left: 76px;
+  padding-left: 68px;
 }
 
 .foot__logo {
