@@ -621,6 +621,7 @@
 
 .faq {
   background: var(--paper);
+  overflow: visible;
   padding-block: clamp(44px, 5.5vw, 80px);
 }
 
@@ -659,8 +660,15 @@
 .faq__aside {
   display: flex;
   flex-direction: column;
-  gap: 16px;
   height: 100%;
+}
+
+.faq__aside-inner {
+  position: sticky;
+  top: calc(var(--header-h) + 20px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
 .faq__media {
@@ -669,10 +677,6 @@
   aspect-ratio: 3 / 2;
   border-radius: var(--radius-xl);
   overflow: hidden;
-}
-
-.faq__note {
-  margin-top: auto;
 }
 
 .faq__note {
@@ -801,6 +805,10 @@
 
   .faq__aside {
     height: auto;
+  }
+
+  .faq__aside-inner {
+    position: static;
   }
 
   .faq__media {
