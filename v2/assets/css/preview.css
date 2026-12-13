@@ -1109,3 +1109,312 @@
     font-size: 0.9rem;
   }
 }
+/* --------------------------------------------------------------------------
+   Контакты: карта слева, приглашение справа (черновик v3)
+   -------------------------------------------------------------------------- */
+
+.visit {
+  padding-block: clamp(44px, 5.5vw, 80px);
+}
+
+.visit .container {
+  max-width: calc(1180px + 2 * var(--gutter));
+}
+
+.visit__head {
+  margin-bottom: clamp(20px, 2.6vw, 32px);
+}
+
+.visit__title {
+  font-size: clamp(1.5rem, 3.4vw, 2.9rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+}
+
+.visit__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(14px, 1.8vw, 22px);
+  align-items: stretch;
+}
+
+.visit__col {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 1.4vw, 16px);
+  min-width: 0;
+}
+
+.visit__card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: clamp(20px, 2.4vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: var(--white);
+}
+
+.visit__rows {
+  display: grid;
+  gap: 16px;
+}
+
+.visit__row {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin: 0;
+  font-size: var(--text-body);
+  line-height: 1.4;
+  font-weight: var(--weight-text);
+  color: var(--ink);
+}
+
+.visit__icon {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  margin-top: 0;
+}
+
+.visit__row a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.visit__row a:hover {
+  color: var(--brand-blue);
+  border-color: currentColor;
+}
+
+.visit__social {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.visit__social-link {
+  display: inline-flex;
+  width: 36px;
+  height: 36px;
+  color: var(--accent);
+  transition: color 0.24s var(--ease), transform 0.24s var(--ease);
+}
+
+.visit__social-link:hover {
+  color: var(--brand-blue);
+  transform: translateY(-1px);
+}
+
+.visit__social-link svg {
+  width: 100%;
+  height: 100%;
+}
+
+.visit__map {
+  flex: 1;
+  min-height: 210px;
+  margin: 0;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--sand);
+}
+
+.visit__map-link {
+  display: block;
+  height: 100%;
+}
+
+.visit__map-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.visit__invite-title {
+  font-size: clamp(1.25rem, 2.4vw, 1.9rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--accent);
+}
+
+.visit__photo {
+  flex: 1;
+  min-height: 280px;
+  margin: 0;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background: var(--sand);
+}
+
+.visit__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.visit__btn {
+  align-self: flex-start;
+}
+
+@media (max-width: 899px) {
+  .visit__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .visit__col--invite {
+    margin-top: 12px;
+  }
+
+  .visit__map {
+    flex: none;
+    min-height: 0;
+    aspect-ratio: 5 / 2;
+  }
+
+  .visit__photo {
+    flex: none;
+    min-height: 0;
+    aspect-ratio: 3 / 2;
+  }
+}
+
+@media (max-width: 599px) {
+  .visit__map {
+    aspect-ratio: 3 / 2;
+  }
+}
+/* --------------------------------------------------------------------------
+   Подвал на фирменном синем
+   -------------------------------------------------------------------------- */
+
+.foot {
+  background: var(--accent);
+  color: #ffffff;
+  padding-block: clamp(32px, 4vw, 56px);
+}
+
+.foot .container {
+  max-width: calc(1180px + 2 * var(--gutter));
+}
+
+.foot p {
+  margin: 0;
+}
+
+.foot__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: clamp(24px, 3vw, 48px);
+  align-items: start;
+}
+
+/* логотип по высоте равен двум строкам текста справа от него */
+.foot__brand {
+  position: relative;
+  padding-left: 64px;
+}
+
+.foot__logo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: auto;
+  height: 100%;
+}
+
+.foot__name {
+  font-size: 1.06rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #ffffff;
+}
+
+.foot__tag {
+  margin-top: 2px;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.foot__col {
+  justify-self: end;
+  text-align: right;
+}
+
+.foot__person {
+  font-size: var(--text-body);
+  line-height: 1.4;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.foot__inn {
+  margin-top: 4px;
+  font-size: var(--text-body);
+  line-height: 1.4;
+  font-weight: var(--weight-text);
+  color: #ffffff;
+}
+
+/* нижняя строка: копирайт слева, политика по центру, оферта справа */
+.foot__bottom {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: 8px 24px;
+  margin-top: clamp(24px, 3vw, 40px);
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 0.86rem;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.foot__copy {
+  justify-self: start;
+}
+
+.foot__policy {
+  justify-self: center;
+}
+
+.foot__legal {
+  justify-self: end;
+  text-align: right;
+}
+
+@media (max-width: 899px) {
+  .foot__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .foot__col {
+    justify-self: start;
+    text-align: left;
+    margin-top: 16px;
+  }
+
+  .foot__bottom {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+
+  .foot__copy,
+  .foot__policy,
+  .foot__legal {
+    justify-self: start;
+    text-align: left;
+  }
+}
