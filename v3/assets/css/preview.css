@@ -1164,7 +1164,7 @@
 .visit__row {
   display: flex;
   align-items: flex-start;
-  gap: 12px;
+  gap: 14px;
   margin: 0;
   font-size: var(--text-body);
   line-height: 1.4;
@@ -1174,9 +1174,9 @@
 
 .visit__icon {
   flex: none;
-  width: 28px;
-  height: 28px;
-  margin-top: -2px;
+  width: 26px;
+  height: 26px;
+  margin-top: 0;
 }
 
 .visit__row a {
