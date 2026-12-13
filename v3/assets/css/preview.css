@@ -1073,7 +1073,7 @@
 }
 
 .room__item:nth-child(2) .room__frame img {
-  object-position: 42% center;
+  object-position: center 72%;
 }
 
 .room__item:nth-child(3) .room__frame img {
