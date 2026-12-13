@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=133">
-  <link rel="stylesheet" href="assets/css/preview.css?v=70">
+  <link rel="stylesheet" href="assets/css/preview.css?v=71">
 
 </head>
 <body>
@@ -278,6 +278,88 @@
           </div>
         </div>
       </section>
+
+      <section class="section results" id="results">
+        <div class="container">
+          <div class="results__head">
+            <h2 class="results__title">До и после процедуры</h2>
+            <div class="results__nav">
+              <button class="results__btn" type="button" data-results="prev" aria-label="Предыдущие работы">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>
+              </button>
+              <button class="results__btn" type="button" data-results="next" aria-label="Следующие работы">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="results__rail" id="results-rail">
+          <figure class="results__item">
+            <img src="assets/img/results-armpits.jpg?v=1" alt="Подмышечная область до и после курса электроэпиляции" width="1000" height="957" loading="lazy">
+            <span class="results__tag results__tag--before">До</span>
+            <span class="results__tag results__tag--after">После</span>
+          </figure>
+          <figure class="results__item">
+            <img src="assets/img/results-armpits-fresh.jpg?v=1" alt="Подмышечная область до и сразу после процедуры" width="1000" height="1000" loading="lazy">
+            <span class="results__tag results__tag--before">До</span>
+            <span class="results__tag results__tag--after">После</span>
+          </figure>
+          <figure class="results__item">
+            <img src="assets/img/results-arm.jpg?v=1" alt="Предплечье до и после электроэпиляции" width="1000" height="1000" loading="lazy">
+            <span class="results__tag results__tag--before">До</span>
+            <span class="results__tag results__tag--after">После</span>
+          </figure>
+          <figure class="results__item">
+            <img src="assets/img/results-leg.jpg?v=1" alt="Голень до и после электроэпиляции" width="1000" height="1000" loading="lazy">
+            <span class="results__tag results__tag--before">До</span>
+            <span class="results__tag results__tag--after">После</span>
+          </figure>
+          <figure class="results__item results__item--vertical">
+            <img src="assets/img/results-chin.jpg?v=1" alt="Подбородок до и после удаления волос" width="1000" height="1000" loading="lazy">
+            <span class="results__tag results__tag--before">До</span>
+            <span class="results__tag results__tag--after">После</span>
+          </figure>
+          <figure class="results__item">
+            <img src="assets/img/results-lip.jpg?v=1" alt="Верхняя губа до и после ухода" width="1000" height="1000" loading="lazy">
+            <span class="results__tag results__tag--before">До</span>
+            <span class="results__tag results__tag--after">После</span>
+          </figure>
+        </div>
+      </section>
+
+      <script>
+        (function () {
+          var rail = document.getElementById('results-rail');
+          if (!rail) return;
+          var prev = rail.parentNode.querySelector('[data-results="prev"]');
+          var next = rail.parentNode.querySelector('[data-results="next"]');
+          var card = rail.querySelector('.results__item');
+
+          function step() {
+            var w = card ? card.getBoundingClientRect().width : rail.clientWidth * 0.8;
+            return Math.max(220, Math.round(w + 20));
+          }
+
+          function sync() {
+            var max = rail.scrollWidth - rail.clientWidth;
+            if (prev) prev.disabled = rail.scrollLeft <= 2;
+            if (next) next.disabled = rail.scrollLeft >= max - 2;
+          }
+
+          Array.prototype.forEach.call([prev, next], function (btn) {
+            if (!btn) return;
+            btn.addEventListener('click', function () {
+              var dir = btn.getAttribute('data-results') === 'next' ? 1 : -1;
+              rail.scrollBy({ left: dir * step(), behavior: 'smooth' });
+            });
+          });
+
+          rail.addEventListener('scroll', sync, { passive: true });
+          window.addEventListener('resize', sync);
+          sync();
+        })();
+      </script>
     <section class="section zones" id="zones">
       <div class="container">
         <div class="zones__head">

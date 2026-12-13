@@ -1110,6 +1110,159 @@
   }
 }
 /* --------------------------------------------------------------------------
+   До и после процедуры (черновик v3)
+   -------------------------------------------------------------------------- */
+
+.results {
+  padding-block: clamp(44px, 5.5vw, 80px);
+  background: var(--paper-soft);
+}
+
+.results .container {
+  max-width: calc(1180px + 2 * var(--gutter));
+}
+
+.results__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: clamp(18px, 2.4vw, 28px);
+}
+
+.results__title {
+  font-size: clamp(1.5rem, 3.4vw, 2.9rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+}
+
+.results__nav {
+  display: flex;
+  gap: 8px;
+  flex: none;
+}
+
+.results__btn {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s var(--ease), transform 0.2s var(--ease);
+}
+
+.results__btn:hover {
+  background: var(--brand-blue);
+}
+
+.results__btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.results__btn:disabled:hover {
+  background: var(--accent);
+}
+
+.results__btn:active {
+  transform: scale(0.96);
+}
+
+.results__btn svg {
+  width: 22px;
+  height: 22px;
+}
+
+.results__rail {
+  --pad: max(var(--gutter), calc((100% - var(--content)) / 2));
+  display: flex;
+  gap: clamp(12px, 1.6vw, 20px);
+  padding-inline: var(--pad);
+  scroll-padding-inline: var(--pad);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.results__rail::-webkit-scrollbar {
+  display: none;
+}
+
+.results__item {
+  position: relative;
+  flex: 0 0 auto;
+  width: clamp(240px, 30vw, 360px);
+  aspect-ratio: 1 / 1;
+  margin: 0;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background: var(--sand);
+  scroll-snap-align: start;
+}
+
+.results__item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.results__tag {
+  position: absolute;
+  top: 12px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(0, 49, 83, 0.88);
+  color: #ffffff;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  pointer-events: none;
+}
+
+.results__tag--before {
+  left: 12px;
+}
+
+.results__tag--after {
+  right: 12px;
+}
+
+.results__item--vertical .results__tag--after {
+  top: auto;
+  right: auto;
+  bottom: 12px;
+  left: 12px;
+}
+
+@media (max-width: 899px) {
+  .results__item {
+    width: 44vw;
+  }
+}
+
+@media (max-width: 599px) {
+  .results__item {
+    width: 74vw;
+  }
+
+  .results__btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .results__btn svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+/* --------------------------------------------------------------------------
    Контакты: карта слева, приглашение справа (черновик v3)
    -------------------------------------------------------------------------- */
 
