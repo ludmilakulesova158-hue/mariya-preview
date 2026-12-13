@@ -1174,10 +1174,9 @@
 
 .visit__icon {
   flex: none;
-  width: 22px;
-  height: 22px;
-  margin-top: 1px;
-  color: var(--brand-blue);
+  width: 28px;
+  height: 28px;
+  margin-top: -2px;
 }
 
 .visit__row a {
