@@ -766,12 +766,31 @@
 
 .faq__q p {
   margin: 0;
-  padding: 0 20px 18px;
+  padding: 0 20px 14px;
   font-size: var(--text-body);
   line-height: 1.5;
   font-weight: var(--weight-text);
   color: var(--ink);
   max-width: 62ch;
+}
+
+.faq__q p + p {
+  padding-top: 0;
+}
+
+.faq__list-ul {
+  margin: 0;
+  padding: 0 20px 18px 38px;
+  max-width: 62ch;
+  list-style: disc;
+  font-size: var(--text-body);
+  line-height: 1.45;
+  font-weight: var(--weight-text);
+  color: var(--ink);
+}
+
+.faq__list-ul li + li {
+  margin-top: 4px;
 }
 
 @media (max-width: 899px) {
