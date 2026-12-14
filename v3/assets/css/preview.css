@@ -1116,7 +1116,7 @@
   }
 }
 /* --------------------------------------------------------------------------
-   Косметология (черновик v3)
+   Услуги косметолога: дополнительный блок (черновик v3)
    -------------------------------------------------------------------------- */
 
 .cosmo {
@@ -1128,20 +1128,29 @@
 }
 
 .cosmo__head {
-  max-width: 720px;
-  margin-bottom: clamp(20px, 2.6vw, 32px);
+  max-width: 760px;
+  margin-bottom: clamp(22px, 2.8vw, 34px);
+}
+
+.cosmo__kicker {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brand-blue);
 }
 
 .cosmo__title {
-  font-size: clamp(1.5rem, 3.4vw, 2.9rem);
-  line-height: 1.12;
-  letter-spacing: -0.02em;
+  font-size: clamp(1.3rem, 2.2vw, 1.9rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
   color: var(--accent);
 }
 
 .cosmo__lead {
-  max-width: 58ch;
-  margin-top: 12px;
+  max-width: 62ch;
+  margin-top: 10px;
   font-size: var(--text-lead);
   line-height: 1.55;
   font-weight: var(--weight-text);
@@ -1150,18 +1159,12 @@
 
 .cosmo__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 360px);
-  gap: clamp(24px, 3.4vw, 48px);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 320px) minmax(0, 1fr);
+  gap: clamp(20px, 2.6vw, 36px);
   align-items: start;
 }
 
-.cosmo__groups {
-  columns: 2;
-  column-gap: clamp(20px, 2.6vw, 36px);
-}
-
 .cosmo__group {
-  break-inside: avoid;
   margin-bottom: 22px;
 }
 
@@ -1182,37 +1185,35 @@
 
 .cosmo__row {
   display: flex;
-  align-items: baseline;
+  align-items: flex-start;
   justify-content: space-between;
-  gap: 12px;
-  padding: 9px 0;
+  gap: 16px;
+  padding: 10px 0;
   border-top: 1px solid var(--line);
   font-size: var(--text-body);
   line-height: 1.35;
 }
 
 .cosmo__name {
+  flex: 1 1 auto;
+  min-width: 0;
   color: var(--ink);
   font-weight: var(--weight-text);
 }
 
 .cosmo__time {
-  display: inline-block;
-  margin-left: 6px;
+  display: block;
+  margin-top: 2px;
   font-size: 0.84rem;
+  line-height: 1.3;
   color: var(--ink-soft);
-  white-space: nowrap;
 }
 
 .cosmo__price {
-  flex: none;
+  flex: 0 0 auto;
   font-weight: 700;
   color: var(--accent);
   white-space: nowrap;
-}
-
-.cosmo__cta {
-  margin-top: 10px;
 }
 
 .cosmo__media {
@@ -1220,7 +1221,7 @@
   align-items: flex-end;
   justify-content: center;
   margin: 0;
-  padding: 22px 22px 0;
+  padding: 20px 20px 0;
   border-radius: 32px;
   background: var(--sand);
   overflow: hidden;
@@ -1232,21 +1233,35 @@
   height: auto;
 }
 
+.cosmo__actions {
+  margin-top: clamp(22px, 2.8vw, 34px);
+  text-align: center;
+}
+
+.cosmo__cta {
+  border-color: var(--accent);
+  background: var(--white);
+  color: var(--accent);
+}
+
+.cosmo__cta:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
 @media (max-width: 899px) {
   .cosmo__grid {
     grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
   }
 
   .cosmo__media {
     order: -1;
-    max-width: 320px;
+    width: 100%;
+    max-width: 300px;
     margin-inline: auto;
-  }
-}
-
-@media (max-width: 599px) {
-  .cosmo__groups {
-    columns: 1;
   }
 }
 /* --------------------------------------------------------------------------
