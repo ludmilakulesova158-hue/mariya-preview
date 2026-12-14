@@ -1144,7 +1144,7 @@
   grid-template-columns: minmax(0, 1fr) 320px;
   gap: clamp(24px, 3vw, 40px);
   align-items: stretch;
-  --about-h: 470px;
+  --about-h: 517px;
 }
 
 .about__person {
