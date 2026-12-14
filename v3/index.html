@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=133">
-  <link rel="stylesheet" href="assets/css/preview.css?v=27">
+  <link rel="stylesheet" href="assets/css/preview.css?v=28">
 
 </head>
 <body>
@@ -599,109 +599,145 @@
       <section class="section reviews" id="reviews">
         <div class="container">
           <div class="reviews__head">
-            <h2 class="reviews__title">Отзывы</h2>
-            <div class="reviews__summary">
-              <span class="reviews__score">4,5</span>
-              <span class="reviews__summary-stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="rv-half" x1="0" x2="1" y1="0" y2="0"><stop offset="50%" stop-color="currentColor"/><stop offset="50%" stop-color="currentColor" stop-opacity="0.22"/></linearGradient></defs><path fill="url(#rv-half)" d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></span>
-              <a class="reviews__link" href="https://yandex.ru/maps/org/elektroepilyatsiya_marii/12180668442/reviews/" target="_blank" rel="noopener">12 отзывов на Яндекс.Картах</a>
+            <div class="reviews__head-copy">
+              <h2 class="reviews__title">Отзывы</h2>
+              <p class="reviews__source">По данным Яндекс.Карт</p>
+            </div>
+            <div class="reviews__nav">
+              <button class="reviews__btn" type="button" data-reviews="prev" aria-label="Предыдущие отзывы">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>
+              </button>
+              <button class="reviews__btn" type="button" data-reviews="next" aria-label="Следующие отзывы">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg>
+              </button>
             </div>
           </div>
+        </div>
 
-          <div class="reviews__grid">
+        <div class="reviews__rail" id="reviews-rail">
           <article class="reviews__item">
             <div class="reviews__top">
-              <p class="reviews__author">Маргарита Амирова</p>
-              <p class="reviews__date">5 сентября</p>
+              <span class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></span>
+              <span class="reviews__badge" aria-hidden="true">Я</span>
             </div>
-            <div class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></div>
             <p class="reviews__text">Хочу сказать огромное спасибо Марии за комплексную процедуру Anti-Acne! Обратилась с проблемой высыпаний, воспалений и неровного тона. Сама процедура прошла очень комфортно, Мария все подробно объясняла по ходу действия.
 
 Но главное — это результат после: в отличие от предыдущего опыта, после процедуры не было вообще никаких воспалений, покраснения сошли быстро, а кожа стала просто невероятно чистой и гладкой на ощупь. Тон выровнялся, исчезла жирность. Прошло уже несколько дней, и состояние кожи только радует!
 
 Однозначно рекомендую Марию как профессионала, который знает свое дело и действительно помогает коже, а не травмирует её. Теперь только к ней! 💯</p>
+            <div class="reviews__foot">
+              <span class="reviews__author">Маргарита Амирова</span>
+              <span class="reviews__date">5 сентября</span>
+            </div>
           </article>
           <article class="reviews__item">
             <div class="reviews__top">
-              <p class="reviews__author">София В.</p>
-              <p class="reviews__date">30 августа</p>
+              <span class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></span>
+              <span class="reviews__badge" aria-hidden="true">Я</span>
             </div>
-            <div class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></div>
             <p class="reviews__text">Решила начать курс электроэпиляции, выбрала данную студию, улобную по расположению и не пожалела!!! Мария все очень полробно объяснила, дала рекомендации по уходу после процедуры. Сама процедура прошла очень комфортно! 
 Студия удобно расположена, внутри уютно и чисто
 В общем осталась очень довольна, записалась на курс</p>
+            <div class="reviews__foot">
+              <span class="reviews__author">София В.</span>
+              <span class="reviews__date">30 августа</span>
+            </div>
           </article>
           <article class="reviews__item">
             <div class="reviews__top">
-              <p class="reviews__author">Мария С.</p>
-              <p class="reviews__date">8 сентября</p>
+              <span class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></span>
+              <span class="reviews__badge" aria-hidden="true">Я</span>
             </div>
-            <div class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></div>
             <p class="reviews__text">Была на приеме у Марии по уходу за кожей лица. Мария подробно провела консультацию, рассказала об уходовых процедурах, каждый шаг проговаривала. Делали чистку +маску, сужающую поры+ альгинатную маску. Хочу отметить, что у Марии очень приятная энергетика и легкость в общении. Время пролетело незаметно, еще обязательно приду! Большое спасибо!</p>
+            <div class="reviews__foot">
+              <span class="reviews__author">Мария С.</span>
+              <span class="reviews__date">8 сентября</span>
+            </div>
           </article>
           <article class="reviews__item">
             <div class="reviews__top">
-              <p class="reviews__author">Victoria</p>
-              <p class="reviews__date">11 июля</p>
+              <span class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></span>
+              <span class="reviews__badge" aria-hidden="true">Я</span>
             </div>
-            <div class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></div>
             <p class="reviews__text">Хочется поблагодарить мастера Марию за её профессионализм и внимательность. Электроэпиляция - сама по себе не очень приятная процедура, но тем не менее все прошло гладко и максимально комфортно. Помещение чистое, светлое и аккуратное, что немаловажно.</p>
+            <div class="reviews__foot">
+              <span class="reviews__author">Victoria</span>
+              <span class="reviews__date">11 июля</span>
+            </div>
           </article>
           <article class="reviews__item">
             <div class="reviews__top">
-              <p class="reviews__author">Диана</p>
-              <p class="reviews__date">29 ноября</p>
+              <span class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></span>
+              <span class="reviews__badge" aria-hidden="true">Я</span>
             </div>
-            <div class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></div>
             <p class="reviews__text">Прохожу у Марии курс электроэпиляции. Уже нравится, что мастер подробно отслеживает особенности роста волос, объясняет, почему нужны повторные процедуры и как правильно соблюдать интервалы. Никаких завышенных обещаний, всё честно и профессионально. Рада, что обратилась именно к ней!</p>
+            <div class="reviews__foot">
+              <span class="reviews__author">Диана</span>
+              <span class="reviews__date">29 ноября</span>
+            </div>
           </article>
           <article class="reviews__item">
             <div class="reviews__top">
-              <p class="reviews__author">polusonnaya</p>
-              <p class="reviews__date">5 декабря</p>
+              <span class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></span>
+              <span class="reviews__badge" aria-hidden="true">Я</span>
             </div>
-            <div class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></div>
             <p class="reviews__text">Очень приятный мастер! Процедура проходит максимально комфортно, всё аккуратно, профессионально и с заботой о клиенте. Мария подробно объясняет каждый этап, создаёт уютную атмосферу и располагает к себе. Результатом очень довольна, с удовольствием рекомендую! ❤️</p>
+            <div class="reviews__foot">
+              <span class="reviews__author">polusonnaya</span>
+              <span class="reviews__date">5 декабря</span>
+            </div>
           </article>
           <article class="reviews__item">
             <div class="reviews__top">
-              <p class="reviews__author">Дарья Сиротенко</p>
-              <p class="reviews__date">9 декабря</p>
+              <span class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></span>
+              <span class="reviews__badge" aria-hidden="true">Я</span>
             </div>
-            <div class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></div>
             <p class="reviews__text">Хочу сказать большое спасибо Марии за внимательный подход к клиенту и качество процедур. Была на электроэпиляции все пошло супер быстро, качественно и по приятной цене
 Езжу к Марии из Москвы в Мытищи и это точно того стоит😊🤍</p>
+            <div class="reviews__foot">
+              <span class="reviews__author">Дарья Сиротенко</span>
+              <span class="reviews__date">9 декабря</span>
+            </div>
           </article>
           <article class="reviews__item">
             <div class="reviews__top">
-              <p class="reviews__author">e.</p>
-              <p class="reviews__date">26 февраля</p>
+              <span class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></span>
+              <span class="reviews__badge" aria-hidden="true">Я</span>
             </div>
-            <div class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></div>
             <p class="reviews__text">Честно скажу, я не из тех, кто легко доверяет такие процедуры. Но к Марии пошла по рекомендации и вообще не пожалела. Очень приятный человек. Без лишнего пафоса, без напряжения. Все спокойно, по делу. Если что-то непонятно объяснит. Если переживаешь поддержит. Процедура прошла намного комфортнее, чем я ожидала. Видно, что рука набита и человек знает, что делает. Теперь понимаю, почему к ней возвращаются!)</p>
+            <div class="reviews__foot">
+              <span class="reviews__author">e.</span>
+              <span class="reviews__date">26 февраля</span>
+            </div>
           </article>
           <article class="reviews__item">
             <div class="reviews__top">
-              <p class="reviews__author">ольга шумкова</p>
-              <p class="reviews__date">1 декабря</p>
+              <span class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></span>
+              <span class="reviews__badge" aria-hidden="true">Я</span>
             </div>
-            <div class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></div>
             <p class="reviews__text">Очень довольна посещением.Мария,очень хороший специалист,справляющийся с любой задачей,очень профессионально реагирующая на все пожелания.Не ожидала,что процедура окажется настолько комфортной.</p>
+            <div class="reviews__foot">
+              <span class="reviews__author">ольга шумкова</span>
+              <span class="reviews__date">1 декабря</span>
+            </div>
           </article>
           <article class="reviews__item">
             <div class="reviews__top">
-              <p class="reviews__author">Valeria</p>
-              <p class="reviews__date">2 декабря</p>
+              <span class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></span>
+              <span class="reviews__badge" aria-hidden="true">Я</span>
             </div>
-            <div class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></div>
             <p class="reviews__text">Была на чистке лица. Очень понравился подход к работе, всё акку-ратно, бережно и профессионально.
 Мария подробно объясняет каждый этап процедуры, даёт рекомендации по уходу. После процедуры кожа выглядит намного свежее. Обязательно приду ещё🤍</p>
+            <div class="reviews__foot">
+              <span class="reviews__author">Valeria</span>
+              <span class="reviews__date">2 декабря</span>
+            </div>
           </article>
           <article class="reviews__item">
             <div class="reviews__top">
-              <p class="reviews__author">Арина Т.</p>
-              <p class="reviews__date">26 февраля</p>
+              <span class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></span>
+              <span class="reviews__badge" aria-hidden="true">Я</span>
             </div>
-            <div class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></div>
             <p class="reviews__text">Хочу от души порекомендовать электроэпиляцию у Марии 😍
 
 Это место, куда приходишь с волнением, а уходишь с ощущением спокойствия и уверенности в себе.
@@ -715,18 +751,70 @@
 Если вы давно думали об электроэпиляции, но сомневались вам точно сюда.
 
 Мария – специалист, к которому хочется возвращаться и которого хочется рекомендовать ❤️</p>
+            <div class="reviews__foot">
+              <span class="reviews__author">Арина Т.</span>
+              <span class="reviews__date">26 февраля</span>
+            </div>
           </article>
           <article class="reviews__item">
             <div class="reviews__top">
-              <p class="reviews__author">Инкогнито 1761</p>
-              <p class="reviews__date">29 августа</p>
+              <span class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></span>
+              <span class="reviews__badge" aria-hidden="true">Я</span>
             </div>
-            <div class="reviews__stars" aria-label="Оценка 5 из 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></div>
             <p class="reviews__text">Великолепный мастер и высочайший сервис! Ни разу не пожалел что обратился сюда :) рекомендую!</p>
+            <div class="reviews__foot">
+              <span class="reviews__author">Инкогнито 1761</span>
+              <span class="reviews__date">29 августа</span>
+            </div>
           </article>
-          </div>
+          <article class="reviews__item reviews__item--summary">
+            <div class="reviews__summary-top">
+              <span class="reviews__summary-name">Электроэпиляция Марии</span>
+              <span class="reviews__summary-source">Яндекс Карты</span>
+            </div>
+            <div class="reviews__summary-score">
+              <span class="reviews__score">4,5</span>
+              <span class="reviews__summary-stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="rv-half" x1="0" x2="1" y1="0" y2="0"><stop offset="50%" stop-color="currentColor"/><stop offset="50%" stop-color="currentColor" stop-opacity="0.25"/></linearGradient></defs><path fill="url(#rv-half)" d="M12 3.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.62 6.9 19.3l.97-5.68-3.75-4.02 5.7-.83L12 3.6Z"/></svg></span>
+            </div>
+            <p class="reviews__summary-count">12 отзывов &middot; 12 оценок</p>
+            <a class="btn btn--primary reviews__cta" href="https://yandex.ru/maps/org/elektroepilyatsiya_marii/12180668442/reviews/?add-review=true" target="_blank" rel="noopener">Оставить отзыв</a>
+            <a class="reviews__all" href="https://yandex.ru/maps/org/elektroepilyatsiya_marii/12180668442/reviews/" target="_blank" rel="noopener">Больше отзывов на Яндекс.Картах</a>
+          </article>
         </div>
       </section>
+
+      <script>
+        (function () {
+          var rail = document.getElementById('reviews-rail');
+          if (!rail) return;
+          var prev = document.querySelector('[data-reviews="prev"]');
+          var next = document.querySelector('[data-reviews="next"]');
+          var card = rail.querySelector('.reviews__item');
+
+          function step() {
+            var w = card ? card.getBoundingClientRect().width : rail.clientWidth * 0.8;
+            return Math.max(260, Math.round(w + 20));
+          }
+
+          function sync() {
+            var max = rail.scrollWidth - rail.clientWidth;
+            if (prev) prev.disabled = rail.scrollLeft <= 2;
+            if (next) next.disabled = rail.scrollLeft >= max - 2;
+          }
+
+          Array.prototype.forEach.call([prev, next], function (btn) {
+            if (!btn) return;
+            btn.addEventListener('click', function () {
+              var dir = btn.getAttribute('data-reviews') === 'next' ? 1 : -1;
+              rail.scrollBy({ left: dir * step(), behavior: 'smooth' });
+            });
+          });
+
+          rail.addEventListener('scroll', sync, { passive: true });
+          window.addEventListener('resize', sync);
+          sync();
+        })();
+      </script>
 
       <section class="section visit" id="contacts">
         <div class="container">
