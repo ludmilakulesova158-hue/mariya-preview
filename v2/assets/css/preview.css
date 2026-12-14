@@ -1221,6 +1221,9 @@
 }
 
 .about__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   margin-top: auto;
   padding-top: 0;
   align-self: flex-start;
@@ -1243,6 +1246,12 @@
   border-color: var(--accent);
   background: var(--accent);
   color: #ffffff;
+}
+
+.about__btn svg {
+  flex: none;
+  width: 15px;
+  height: 15px;
 }
 
 .about__btn:focus-visible {
