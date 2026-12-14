@@ -1110,6 +1110,144 @@
   }
 }
 /* --------------------------------------------------------------------------
+   Отзывы с Яндекс.Карт (черновик v3)
+   -------------------------------------------------------------------------- */
+
+.reviews {
+  padding-block: clamp(44px, 5.5vw, 80px);
+}
+
+.reviews .container {
+  max-width: calc(1180px + 2 * var(--gutter));
+}
+
+.reviews__head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+  margin-bottom: clamp(20px, 2.6vw, 32px);
+}
+
+.reviews__title {
+  font-size: clamp(1.5rem, 3.4vw, 2.9rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+}
+
+.reviews__summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reviews__score {
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.reviews__summary-stars {
+  display: inline-flex;
+  gap: 2px;
+  color: var(--brand-blue);
+}
+
+.reviews__summary-stars svg {
+  width: 18px;
+  height: 18px;
+}
+
+.reviews__link {
+  font-size: 0.9rem;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.reviews__link:hover {
+  color: var(--brand-blue);
+  border-color: currentColor;
+}
+
+.reviews__grid {
+  columns: 3;
+  column-gap: clamp(14px, 1.8vw, 22px);
+}
+
+.reviews__item {
+  break-inside: avoid;
+  margin: 0 0 clamp(14px, 1.8vw, 22px);
+  padding: clamp(18px, 2vw, 24px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--white);
+}
+
+.reviews__top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.reviews__author {
+  margin: 0;
+  font-size: var(--text-body);
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--accent);
+}
+
+.reviews__date {
+  flex: none;
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.35;
+  color: var(--ink-soft);
+}
+
+.reviews__stars {
+  display: flex;
+  gap: 2px;
+  margin-top: 8px;
+  color: var(--brand-blue);
+}
+
+.reviews__stars svg {
+  width: 14px;
+  height: 14px;
+}
+
+.reviews__text {
+  margin: 12px 0 0;
+  font-size: var(--text-body);
+  line-height: 1.5;
+  font-weight: var(--weight-text);
+  color: var(--ink);
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1099px) {
+  .reviews__grid {
+    columns: 2;
+  }
+}
+
+@media (max-width: 699px) {
+  .reviews__grid {
+    columns: 1;
+  }
+
+  .reviews__head {
+    align-items: flex-start;
+  }
+}
+/* --------------------------------------------------------------------------
    До и после процедуры (черновик v3)
    -------------------------------------------------------------------------- */
 
