@@ -1116,6 +1116,140 @@
   }
 }
 /* --------------------------------------------------------------------------
+   Косметология (черновик v3)
+   -------------------------------------------------------------------------- */
+
+.cosmo {
+  padding-block: clamp(44px, 5.5vw, 80px);
+}
+
+.cosmo .container {
+  max-width: calc(1180px + 2 * var(--gutter));
+}
+
+.cosmo__head {
+  max-width: 720px;
+  margin-bottom: clamp(20px, 2.6vw, 32px);
+}
+
+.cosmo__title {
+  font-size: clamp(1.5rem, 3.4vw, 2.9rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+}
+
+.cosmo__lead {
+  max-width: 58ch;
+  margin-top: 12px;
+  font-size: var(--text-lead);
+  line-height: 1.55;
+  font-weight: var(--weight-text);
+  color: var(--ink);
+}
+
+.cosmo__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 360px);
+  gap: clamp(24px, 3.4vw, 48px);
+  align-items: start;
+}
+
+.cosmo__groups {
+  columns: 2;
+  column-gap: clamp(20px, 2.6vw, 36px);
+}
+
+.cosmo__group {
+  break-inside: avoid;
+  margin-bottom: 22px;
+}
+
+.cosmo__group-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.cosmo__list {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cosmo__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+  font-size: var(--text-body);
+  line-height: 1.35;
+}
+
+.cosmo__name {
+  color: var(--ink);
+  font-weight: var(--weight-text);
+}
+
+.cosmo__time {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 0.84rem;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.cosmo__price {
+  flex: none;
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.cosmo__cta {
+  margin-top: 10px;
+}
+
+.cosmo__media {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  margin: 0;
+  padding: 22px 22px 0;
+  border-radius: 32px;
+  background: var(--sand);
+  overflow: hidden;
+}
+
+.cosmo__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 899px) {
+  .cosmo__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cosmo__media {
+    order: -1;
+    max-width: 320px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 599px) {
+  .cosmo__groups {
+    columns: 1;
+  }
+}
+/* --------------------------------------------------------------------------
    Образование (черновик v3)
    -------------------------------------------------------------------------- */
 
