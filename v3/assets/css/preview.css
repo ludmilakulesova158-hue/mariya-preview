@@ -1981,8 +1981,7 @@
 
 .foot__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  column-gap: clamp(24px, 3vw, 48px);
+  grid-template-columns: minmax(0, 1fr);
   align-items: start;
 }
 
@@ -2017,26 +2016,6 @@
   color: rgba(255, 255, 255, 0.62);
 }
 
-.foot__col {
-  justify-self: end;
-  text-align: right;
-}
-
-.foot__person {
-  font-size: var(--text-body);
-  line-height: 1.4;
-  font-weight: 600;
-  color: #ffffff;
-}
-
-.foot__inn {
-  margin-top: 4px;
-  font-size: var(--text-body);
-  line-height: 1.4;
-  font-weight: var(--weight-text);
-  color: #ffffff;
-}
-
 /* нижняя строка: копирайт слева, политика по центру, оферта справа */
 .foot__bottom {
   display: grid;
@@ -2053,6 +2032,13 @@
 
 .foot__copy {
   justify-self: start;
+  white-space: nowrap;
+}
+
+@media (max-width: 699px) {
+  .foot__copy {
+    white-space: normal;
+  }
 }
 
 .foot__policy {
@@ -2064,17 +2050,8 @@
   text-align: right;
 }
 
-@media (max-width: 899px) {
-  .foot__grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .foot__col {
-    justify-self: start;
-    text-align: left;
-    margin-top: 16px;
-  }
-
+/* ниже 1100 нижняя строка не помещается в три колонки — складываем в столбик */
+@media (max-width: 1099px) {
   .foot__bottom {
     grid-template-columns: minmax(0, 1fr);
     gap: 6px;
@@ -2085,5 +2062,17 @@
   .foot__legal {
     justify-self: start;
     text-align: left;
+  }
+}
+
+@media (max-width: 899px) {
+  .foot__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 359px) {
+  .foot__copy {
+    font-size: 0.78rem;
   }
 }
