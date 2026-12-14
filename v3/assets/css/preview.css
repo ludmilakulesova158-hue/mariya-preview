@@ -1169,6 +1169,19 @@
   margin-bottom: 22px;
 }
 
+.cosmo__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  list-style: none;
+  cursor: default;
+}
+
+.cosmo__summary::-webkit-details-marker {
+  display: none;
+}
+
 .cosmo__group-title {
   font-size: 0.88rem;
   font-weight: 800;
@@ -1263,6 +1276,39 @@
     width: 100%;
     max-width: 300px;
     margin-inline: auto;
+  }
+
+  /* на телефоне группы — аккордеон */
+  .cosmo__group {
+    margin-bottom: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .cosmo__summary {
+    padding: 15px 0;
+    cursor: pointer;
+  }
+
+  .cosmo__summary::after {
+    content: "+";
+    flex: none;
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1;
+    color: var(--brand-blue);
+  }
+
+  .cosmo__group[open] .cosmo__summary::after {
+    content: "−";
+  }
+
+  .cosmo__list {
+    margin-top: 0;
+    padding-bottom: 14px;
+  }
+
+  .cosmo__row:first-child {
+    border-top: 0;
   }
 }
 /* --------------------------------------------------------------------------
