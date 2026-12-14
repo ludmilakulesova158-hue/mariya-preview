@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=133">
-  <link rel="stylesheet" href="assets/css/preview.css?v=29">
+  <link rel="stylesheet" href="assets/css/preview.css?v=30">
 
 </head>
 <body>
@@ -570,49 +570,100 @@
       <section class="section about" id="about">
         <div class="container">
           <div class="about__head">
-            <h2 class="about__title">О Марии</h2>
-            <p class="about__lead">Электроэпиляция и эстетическая косметология в Мытищах. Практика с 2021 года.</p>
+            <h2 class="about__title">Образование</h2>
           </div>
 
           <div class="about__grid">
-            <div class="about__copy">
-              <ul class="about__facts">
-                <li>
-                  <span class="about__year">2009</span>
-                  <span class="about__text">Высшее образование в РУДН, специальность «Фармация», квалификация «Провизор».</span>
-                </li>
-                <li>
-                  <span class="about__year">2022</span>
-                  <span class="about__text">Ординатура Первого МГМУ имени И.М. Сеченова, «Фармацевтическая химия и фармакогнозия», провизор-аналитик.</span>
-                </li>
-                <li>
-                  <span class="about__year">2022</span>
-                  <span class="about__text">Профессиональная переподготовка «Специалист по предоставлению бытовых косметических услуг», 320 часов, косметик 4 разряда.</span>
-                </li>
-                <li>
-                  <span class="about__year">2026</span>
-                  <span class="about__text">Переподготовка «Преподаватель косметик-эстетист по уходу за лицом», 256 часов, и повышение квалификации на 22 часа.</span>
-                </li>
-              </ul>
-            </div>
+            <figure class="about__person">
+              <img class="about__photo" src="assets/img/hero-electro-full.png?v=1" alt="Мелихова Мария" width="941" height="1671" loading="lazy">
+              <figcaption class="about__name">Мелихова Мария</figcaption>
+            </figure>
 
-            <div class="about__docs">
-              <a class="about__doc" href="assets/img/about-education.jpg" target="_blank" rel="noopener">
-                <img src="assets/img/about-education.jpg?v=1" alt="Диплом РУДН, 2009 год" width="644" height="984" loading="lazy">
-              </a>
-              <a class="about__doc" href="assets/img/about-residency.jpg" target="_blank" rel="noopener">
-                <img src="assets/img/about-residency.jpg?v=1" alt="Диплом об окончании ординатуры Сеченовского университета, 2022 год" width="1100" height="726" loading="lazy">
-              </a>
-              <a class="about__doc" href="assets/img/about-cosmetology.jpg" target="_blank" rel="noopener">
-                <img src="assets/img/about-cosmetology.jpg?v=1" alt="Свидетельство о профессиональном обучении по косметологии, 2022 год" width="1100" height="821" loading="lazy">
-              </a>
-              <a class="about__doc" href="assets/img/about-teaching.jpg" target="_blank" rel="noopener">
-                <img src="assets/img/about-teaching.jpg?v=1" alt="Диплом о профессиональной переподготовке преподавателя косметик-эстетиста, 2026 год" width="1009" height="758" loading="lazy">
-              </a>
+            <div class="about__cards">
+              <article class="about__card">
+                <span class="about__year">2009</span>
+                <h3 class="about__card-title">Высшее образование</h3>
+                <p class="about__card-text">РУДН, специальность &laquo;Фармация&raquo;, квалификация &laquo;Провизор&raquo;.</p>
+                <button class="about__btn" type="button" data-doc-img="assets/img/about-education.jpg?v=2" data-doc-title="Диплом РУДН, 2009 год">Смотреть диплом</button>
+              </article>
+              <article class="about__card">
+                <span class="about__year">2022</span>
+                <h3 class="about__card-title">Ординатура</h3>
+                <p class="about__card-text">Первый МГМУ имени И.М.&nbsp;Сеченова, &laquo;Фармацевтическая химия и&nbsp;фармакогнозия&raquo;, провизор-аналитик.</p>
+                <button class="about__btn" type="button" data-doc-img="assets/img/about-residency.jpg?v=2" data-doc-title="Диплом об окончании ординатуры, 2022 год">Смотреть диплом</button>
+              </article>
+              <article class="about__card">
+                <span class="about__year">2022</span>
+                <h3 class="about__card-title">Косметология</h3>
+                <p class="about__card-text">&laquo;Специалист по&nbsp;предоставлению бытовых косметических услуг&raquo;, 320&nbsp;часов, косметик 4&nbsp;разряда.</p>
+                <button class="about__btn" type="button" data-doc-img="assets/img/about-cosmetology.jpg?v=2" data-doc-title="Свидетельство о профессиональном обучении, 2022 год">Смотреть диплом</button>
+              </article>
+              <article class="about__card">
+                <span class="about__year">2026</span>
+                <h3 class="about__card-title">Преподавание</h3>
+                <p class="about__card-text">&laquo;Преподаватель косметик-эстетист по&nbsp;уходу за&nbsp;лицом&raquo;, 256&nbsp;часов.</p>
+                <button class="about__btn" type="button" data-doc-img="assets/img/about-teaching.jpg?v=2" data-doc-title="Диплом о профессиональной переподготовке, 2026 год">Смотреть диплом</button>
+              </article>
             </div>
           </div>
         </div>
       </section>
+
+      <div class="doc" id="doc-modal" hidden>
+        <div class="doc__overlay" data-doc-close></div>
+        <div class="doc__dialog" role="dialog" aria-modal="true" aria-labelledby="doc-title">
+          <button class="doc__close" type="button" aria-label="Закрыть" data-doc-close>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+          <p class="doc__title" id="doc-title"></p>
+          <img class="doc__img" id="doc-img" alt="" src="">
+        </div>
+      </div>
+
+      <script>
+        (function () {
+          var modal = document.getElementById('doc-modal');
+          if (!modal) return;
+          var img = document.getElementById('doc-img');
+          var title = document.getElementById('doc-title');
+          var closeBtn = modal.querySelector('.doc__close');
+          var lastFocus = null;
+
+          function open(btn) {
+            lastFocus = btn;
+            img.src = btn.getAttribute('data-doc-img');
+            img.alt = btn.getAttribute('data-doc-title');
+            title.textContent = btn.getAttribute('data-doc-title');
+            modal.hidden = false;
+            document.documentElement.style.overflow = 'hidden';
+            closeBtn.focus();
+          }
+
+          function close() {
+            modal.hidden = true;
+            img.removeAttribute('src');
+            document.documentElement.style.overflow = '';
+            if (lastFocus) lastFocus.focus();
+          }
+
+          Array.prototype.forEach.call(document.querySelectorAll('[data-doc-img]'), function (btn) {
+            btn.addEventListener('click', function () { open(btn); });
+          });
+
+          modal.addEventListener('click', function (e) {
+            if (e.target.closest('[data-doc-close]')) close();
+          });
+
+          document.addEventListener('keydown', function (e) {
+            if (modal.hidden) return;
+            if (e.key === 'Escape') { close(); return; }
+            if (e.key === 'Tab') {
+              e.preventDefault();
+              closeBtn.focus();
+            }
+          });
+        })();
+      </script>
     <section class="section room" id="cabinet">
         <div class="container">
           <div class="room__head">
@@ -947,7 +998,7 @@
         </div>
 
         <div class="foot__col">
-          <p class="foot__person">Мелихова Мария</p>
+          <p class="foot__person">Мелихова Мария Сергеевна</p>
           <p class="foot__inn">ИНН 771619111463</p>
         </div>
       </div>
