@@ -464,6 +464,12 @@
   background: var(--sand);
 }
 
+/* в style.css у #process стоит overflow: visible — из-за него водяные знаки
+   «ЭК» вылезали за край и давали горизонтальную прокрутку на телефоне */
+#process {
+  overflow: clip;
+}
+
 .procedure .container {
   max-width: calc(1180px + 2 * var(--gutter));
 }
