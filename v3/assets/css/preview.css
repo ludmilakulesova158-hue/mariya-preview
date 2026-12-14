@@ -1266,16 +1266,23 @@
 }
 
 @media (max-width: 899px) {
+  /* колонки раскрываются, чтобы все пять групп шли одним списком без лишнего разрыва */
   .cosmo__grid {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .cosmo__col {
+    display: contents;
   }
 
   .cosmo__media {
     order: -1;
     width: 100%;
     max-width: 300px;
-    margin-inline: auto;
+    margin: 0 auto 22px;
   }
 
   /* на телефоне группы — аккордеон */
