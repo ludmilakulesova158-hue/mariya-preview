@@ -1116,6 +1116,515 @@
   }
 }
 /* --------------------------------------------------------------------------
+   Образование (черновик v3)
+   -------------------------------------------------------------------------- */
+
+.about {
+  padding-block: clamp(44px, 5.5vw, 80px);
+  background: var(--sand);
+}
+
+.about .container {
+  max-width: calc(1180px + 2 * var(--gutter));
+}
+
+.about__head {
+  margin-bottom: clamp(20px, 2.6vw, 32px);
+}
+
+.about__title {
+  font-size: clamp(1.5rem, 3.4vw, 2.9rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: clamp(24px, 3vw, 40px);
+  align-items: stretch;
+  --about-h: 470px;
+}
+
+.about__person {
+  position: relative;
+  margin: 0;
+  width: 320px;
+  max-width: 100%;
+  height: var(--about-h);
+}
+
+.about__photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 0;
+}
+
+.about__name {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  margin: 0;
+  padding: 12px 16px;
+  border-radius: 12px 12px 0 0;
+  background: #f9f3eb;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  color: var(--accent);
+}
+
+.about__cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: clamp(12px, 1.6vw, 18px);
+  height: var(--about-h);
+}
+
+.about__card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: clamp(18px, 1.9vw, 24px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--white);
+}
+
+.about__year {
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--brand-blue);
+}
+
+.about__card-title {
+  margin: 2px 0 0;
+  font-size: 1.06rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--accent);
+}
+
+.about__card-text {
+  margin: 0;
+  font-size: var(--text-body);
+  line-height: 1.45;
+  font-weight: var(--weight-text);
+  color: var(--ink);
+}
+
+.about__btn {
+  margin-top: auto;
+  padding-top: 0;
+  align-self: flex-start;
+  padding: 9px 18px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--white);
+  font-family: inherit;
+  margin-block-start: auto;
+  margin-block-end: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--accent);
+  cursor: pointer;
+  transition: background-color 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+
+.about__btn:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.about__btn:focus-visible {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 2px;
+}
+
+/* модальное окно с дипломом */
+.doc {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: grid;
+  place-items: center;
+  padding: clamp(12px, 3vw, 28px);
+}
+
+.doc[hidden] {
+  display: none;
+}
+
+.doc__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 32, 54, 0.74);
+}
+
+.doc__dialog {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(880px, 100%);
+  max-height: 92vh;
+  padding: clamp(14px, 2vw, 20px);
+  border-radius: 20px;
+  background: var(--white);
+  box-shadow: 0 30px 80px -40px rgba(0, 0, 0, 0.65);
+}
+
+.doc__close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.doc__close:hover {
+  background: var(--brand-blue);
+}
+
+.doc__close svg {
+  width: 20px;
+  height: 20px;
+}
+
+.doc__title {
+  padding-right: 52px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--accent);
+}
+
+.doc__img {
+  display: block;
+  width: 100%;
+  max-height: calc(92vh - 120px);
+  object-fit: contain;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+@media (max-width: 899px) {
+  .about__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about__person {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin-inline: auto;
+  }
+
+  .about__photo {
+    height: auto;
+    object-fit: cover;
+  }
+
+  .about__cards {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: auto;
+    height: auto;
+  }
+}
+/* --------------------------------------------------------------------------
+   Отзывы с Яндекс.Карт: горизонтальная лента (черновик v3)
+   -------------------------------------------------------------------------- */
+
+.reviews {
+  padding-block: clamp(44px, 5.5vw, 80px);
+}
+
+.reviews .container {
+  max-width: calc(1180px + 2 * var(--gutter));
+}
+
+.reviews__head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: clamp(20px, 2.6vw, 30px);
+}
+
+.reviews__title {
+  font-size: clamp(1.5rem, 3.4vw, 2.9rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+}
+
+.reviews__source {
+  margin-top: 8px;
+  font-size: var(--text-body);
+  line-height: 1.4;
+  font-weight: var(--weight-text);
+  color: var(--ink);
+}
+
+.reviews__nav {
+  display: flex;
+  gap: 8px;
+  flex: none;
+}
+
+.reviews__btn {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s var(--ease), transform 0.2s var(--ease);
+}
+
+.reviews__btn:hover {
+  background: var(--brand-blue);
+}
+
+.reviews__btn:active {
+  transform: scale(0.96);
+}
+
+.reviews__btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.reviews__btn:disabled:hover {
+  background: var(--accent);
+}
+
+.reviews__btn svg {
+  width: 22px;
+  height: 22px;
+}
+
+.reviews__rail {
+  --pad: max(var(--gutter), calc((100% - var(--content)) / 2));
+  display: flex;
+  align-items: stretch;
+  gap: clamp(12px, 1.6vw, 20px);
+  padding-inline: var(--pad);
+  scroll-padding-inline: var(--pad);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.reviews__rail::-webkit-scrollbar {
+  display: none;
+}
+
+.reviews__item {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 auto;
+  width: clamp(280px, 30vw, 380px);
+  margin: 0;
+  padding: clamp(18px, 2vw, 24px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--white);
+  scroll-snap-align: start;
+}
+
+.reviews__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.reviews__stars {
+  display: inline-flex;
+  gap: 3px;
+  color: var(--brand-blue);
+}
+
+.reviews__stars svg {
+  width: 16px;
+  height: 16px;
+}
+
+.reviews__badge {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: #fc3f1d;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.reviews__text {
+  display: -webkit-box;
+  margin: 14px 0 0;
+  overflow: hidden;
+  font-size: var(--text-body);
+  line-height: 1.5;
+  font-weight: var(--weight-text);
+  color: var(--ink);
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 7;
+  line-clamp: 7;
+}
+
+.reviews__foot {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.reviews__author {
+  font-size: var(--text-body);
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--accent);
+}
+
+.reviews__date {
+  flex: none;
+  font-size: 0.84rem;
+  line-height: 1.35;
+  color: var(--ink-soft);
+}
+
+/* карточка-итог в конце ленты */
+.reviews__item--summary {
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.reviews__summary-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.reviews__summary-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--accent);
+}
+
+.reviews__summary-source {
+  flex: none;
+  font-size: 0.84rem;
+  color: var(--ink-soft);
+}
+
+.reviews__summary-score {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.reviews__score {
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.reviews__summary-stars {
+  display: inline-flex;
+  gap: 3px;
+  color: var(--brand-blue);
+}
+
+.reviews__summary-stars svg {
+  width: 18px;
+  height: 18px;
+}
+
+.reviews__summary-count {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+.reviews__cta {
+  margin-top: auto;
+  justify-content: center;
+}
+
+.reviews__all {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  color: var(--brand-blue);
+  text-align: center;
+  text-decoration: none;
+}
+
+.reviews__all:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 899px) {
+  .reviews__item {
+    width: 44vw;
+  }
+}
+
+@media (max-width: 599px) {
+  .reviews__btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .reviews__btn svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .reviews__item {
+    width: 82vw;
+  }
+}
+/* --------------------------------------------------------------------------
    До и после процедуры (черновик v3)
    -------------------------------------------------------------------------- */
 
