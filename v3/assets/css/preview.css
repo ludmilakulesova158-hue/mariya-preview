@@ -2407,7 +2407,7 @@
 }
 
 .train__title {
-  font-size: clamp(1.5rem, 3.4vw, 2.9rem);
+  font-size: clamp(1.5rem, 2.6vw, 2.2rem);
   font-weight: 700;
   line-height: 1.12;
   letter-spacing: -0.02em;
@@ -2671,7 +2671,7 @@
 .train__facts {
   display: grid;
   grid-template-columns: 1.05fr 1.05fr 0.8fr 1.35fr;
-  gap: clamp(12px, 1.8vw, 24px);
+  gap: clamp(10px, 1.6vw, 22px);
   margin: 18px 0 0;
   padding: 18px 0 0;
   border-top: 1px solid rgba(0, 49, 83, 0.12);
