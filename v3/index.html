@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=133">
-  <link rel="stylesheet" href="assets/css/preview.css?v=59">
+  <link rel="stylesheet" href="assets/css/preview.css?v=60">
 
 </head>
 <body>
@@ -48,7 +48,7 @@
         <a class="nav__link" href="#reviews">Отзывы</a>
         <a class="nav__link" href="#about">Образование</a>
         <a class="nav__link" href="#cosmetology">Косметология</a>
-        <a class="nav__link nav__link--disabled" aria-disabled="true">Обучение</a>
+        <a class="nav__link" href="#training">Обучение</a>
         <a class="nav__link" href="#contacts">Контакты</a>
       </nav>
 
@@ -86,7 +86,7 @@
       <a href="#reviews">Отзывы <span>04</span></a>
       <a href="#about">Образование <span>05</span></a>
       <a href="#cosmetology">Косметология <span>06</span></a>
-      <a class="mobile-nav__link--disabled" aria-disabled="true">Обучение <span>07</span></a>
+      <a href="#training">Обучение <span>07</span></a>
       <a href="#contacts">Контакты <span>08</span></a>
     </nav>
     <div class="mobile-nav__foot">
@@ -1055,6 +1055,326 @@
               if (!mq.matches) e.preventDefault();
             });
           });
+        })();
+      </script>
+      <section class="section train" id="training">
+        <div class="container">
+          <div class="train__top">
+            <div class="train__intro">
+              <p class="train__kicker">Обучение с&nbsp;нуля</p>
+              <h2 class="train__title">Профессия косметик-эстетист</h2>
+              <p class="train__lead">Авторская программа «под ключ»: теория, практика на&nbsp;моделях и&nbsp;бизнес-блок. Занятия индивидуальные, очно-заочно, в&nbsp;Мытищах.</p>
+              <p class="train__outcome">После курса&nbsp;— диплом государственного образца и&nbsp;готовые навыки для&nbsp;работы в&nbsp;салоне или на&nbsp;дому.</p>
+            </div>
+
+            <aside class="train__price-card" aria-label="Стоимость и запись на обучение">
+              <div class="train__price-head">
+                <div>
+                  <p class="train__price-label">Стоимость курса</p>
+                  <p class="train__price">74&nbsp;900&nbsp;₽</p>
+                </div>
+                <span class="train__chip">Рассрочка</span>
+              </div>
+
+              <dl class="train__facts">
+                <div class="train__fact">
+                  <dt>1–2 месяца</dt>
+                  <dd>интенсивной работы</dd>
+                </div>
+                <div class="train__fact">
+                  <dt>Индивидуально</dt>
+                  <dd>очно-заочно</dd>
+                </div>
+                <div class="train__fact">
+                  <dt>С&nbsp;нуля</dt>
+                  <dd>для новичков</dd>
+                </div>
+                <div class="train__fact">
+                  <dt>Диплом</dt>
+                  <dd>государственного образца</dd>
+                </div>
+              </dl>
+
+              <div class="train__actions">
+                <a class="btn btn--primary train__btn" href="https://t.me/marisha19_07" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3.5 10.8l5.3 1.8L11.2 19l3-3.7 4.9 3.4L21 4Z"/><path d="m8.8 12.6 7.2-5.4-4.8 7.2"/></svg>
+                  Записаться на&nbsp;обучение
+                </a>
+                <a class="btn train__btn train__btn--ghost" href="https://max.ru/u/f9LHodD0cOL578NaVFEF2ZKb7h7EGd6dpF4mS9mmzPaxkLosq8t25IZ8laI" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="currentColor"/><circle cx="20" cy="19" r="9.4" fill="none" stroke="#fff" stroke-width="5"/><path d="M12.4 25.8 10.6 33.4a.6.6 0 0 0 .9.6l7-4.1Z" fill="#fff"/></svg>
+                  Узнать подробнее
+                </a>
+                <a class="train__phone" href="tel:+79032716681">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.9l1.5 4-2 1.5a12.5 12.5 0 0 0 5.9 5.9l1.5-2 4 1.5v2.9a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+                  +7&nbsp;903&nbsp;271-66-81
+                </a>
+              </div>
+            </aside>
+          </div>
+
+          <h3 class="train__subtitle">Программа курса</h3>
+          <div class="train__program">
+            <details class="train__module" open>
+              <summary class="train__module-summary">
+                <span class="train__num" aria-hidden="true">01</span>
+                <span class="train__module-head">
+                  <h3 class="train__module-title">Теория</h3>
+                  <span class="train__module-sub">фундамент</span>
+                </span>
+              </summary>
+              <ul class="train__list">
+                <li>Строение и&nbsp;функции кожи, типы кожи и&nbsp;фототипы</li>
+                <li>Как определить запрос клиента за&nbsp;5&nbsp;минут</li>
+                <li>Косметические средства и&nbsp;активные компоненты</li>
+                <li>Асептика и&nbsp;антисептика в&nbsp;работе</li>
+              </ul>
+            </details>
+
+            <details class="train__module" open>
+              <summary class="train__module-summary">
+                <span class="train__num" aria-hidden="true">02</span>
+                <span class="train__module-head">
+                  <h3 class="train__module-title">Практика</h3>
+                  <span class="train__module-sub">руки и&nbsp;техники</span>
+                </span>
+              </summary>
+              <ul class="train__list">
+                <li>Чистки: механическая, комбинированная, ультразвуковая</li>
+                <li>Пилинги: поверхностные и&nbsp;срединные</li>
+                <li>Массаж: классический, пластический, скульптурный (лимфодренаж)</li>
+                <li>Питание и&nbsp;увлажнение: коктейли и&nbsp;маски под&nbsp;задачу</li>
+                <li>Аппаратные методики: микротоки и&nbsp;ультразвук</li>
+                <li>Отработка всех техник на&nbsp;моделях</li>
+              </ul>
+            </details>
+
+            <details class="train__module" open>
+              <summary class="train__module-summary">
+                <span class="train__num" aria-hidden="true">03</span>
+                <span class="train__module-head">
+                  <h3 class="train__module-title">Бизнес-блок</h3>
+                  <span class="train__module-sub">чтобы сразу зарабатывать</span>
+                </span>
+              </summary>
+              <ul class="train__list">
+                <li>Общение с&nbsp;клиентом: диагностика и&nbsp;продажа ухода</li>
+                <li>Протоколы ухода для&nbsp;разных возрастов</li>
+                <li>Подготовка к&nbsp;собеседованию в&nbsp;салон красоты</li>
+              </ul>
+            </details>
+          </div>
+
+          <div class="train__bottom">
+            <div class="train__info">
+              <div class="train__included">
+                <h3 class="train__included-title">Всё включено, без&nbsp;доплат</h3>
+                <p class="train__included-text">Не&nbsp;нужно докупать отдельные курсы по&nbsp;массажу, аппаратным методикам и&nbsp;общению с&nbsp;клиентом — всё уже внутри программы.</p>
+                <ul class="train__checks">
+                  <li><span class="train__check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-7"/></svg></span>Все&nbsp;три блока программы</li>
+                  <li><span class="train__check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-7"/></svg></span>Отработка на&nbsp;моделях</li>
+                  <li><span class="train__check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-7"/></svg></span>Чек-листы, протоколы и&nbsp;методички</li>
+                  <li><span class="train__check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-7"/></svg></span>Диплом государственного образца</li>
+                </ul>
+              </div>
+
+              <div class="train__teacher">
+                <div class="train__teacher-copy">
+                  <p class="train__teacher-label">Преподаватель</p>
+                  <h3 class="train__teacher-name">Мария Мелихова</h3>
+                  <p class="train__teacher-text">Практикующий косметолог-эстетист. Диплом о&nbsp;профессиональной переподготовке «Преподаватель косметик-эстетист по&nbsp;уходу за&nbsp;лицом» — 256&nbsp;академических часов, 2026&nbsp;год.</p>
+                </div>
+                <button class="train__docs-btn" type="button" data-train-doc>
+                  Смотреть документы
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13.5 6.5 19 12l-5.5 5.5"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="train__photos">
+              <figure class="train__photo">
+                <img src="assets/img/train-photo-studio.jpg?v=1" alt="Зона ожидания в&nbsp;кабинете Марии Мелиховой" width="1200" height="900" loading="lazy">
+              </figure>
+              <figure class="train__photo">
+                <img src="assets/img/train-photo-lounge.jpg?v=1" alt="Кресло для&nbsp;посетителей в&nbsp;кабинете" width="832" height="636" loading="lazy">
+              </figure>
+              <figure class="train__photo">
+                <img src="assets/img/train-photo-station.jpg?v=1" alt="Рабочее место косметолога: аппараты и&nbsp;средства ухода" width="1248" height="624" loading="lazy">
+              </figure>
+              <figure class="train__photo">
+                <img src="assets/img/train-photo-reception.jpg?v=1" alt="Стойка ресепшена и&nbsp;награды кабинета" width="1260" height="624" loading="lazy">
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="train-gal" id="train-gal" hidden>
+        <div class="train-gal__overlay" data-train-gal-close></div>
+        <div class="train-gal__dialog" role="dialog" aria-modal="true" aria-labelledby="train-gal-title">
+          <button class="train-gal__close" type="button" aria-label="Закрыть" data-train-gal-close>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+          <div class="train-gal__head">
+            <p class="train-gal__title" id="train-gal-title"></p>
+            <p class="train-gal__count"><span data-train-gal-cur>1</span>&nbsp;/&nbsp;4</p>
+          </div>
+          <div class="train-gal__stage">
+            <button class="train-gal__nav train-gal__nav--prev" type="button" aria-label="Предыдущий документ" data-train-gal-prev>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg>
+            </button>
+            <img class="train-gal__img" id="train-gal-img" alt="" src="">
+            <button class="train-gal__nav train-gal__nav--next" type="button" aria-label="Следующий документ" data-train-gal-next>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg>
+            </button>
+          </div>
+          <div class="train-gal__thumbs" id="train-gal-thumbs"></div>
+        </div>
+      </div>
+
+      <script>
+        (function () {
+          var modules = document.querySelectorAll('.train__module');
+          if (!modules.length) return;
+          var mq = window.matchMedia('(max-width: 1199px)');
+
+          function sync() {
+            Array.prototype.forEach.call(modules, function (d) { d.open = !mq.matches; });
+          }
+
+          sync();
+          if (mq.addEventListener) mq.addEventListener('change', sync);
+          else if (mq.addListener) mq.addListener(sync);
+
+          Array.prototype.forEach.call(modules, function (d) {
+            var s = d.querySelector('.train__module-summary');
+            if (!s) return;
+            s.addEventListener('click', function (e) {
+              if (!mq.matches) e.preventDefault();
+            });
+          });
+        })();
+
+        (function () {
+          var modal = document.getElementById('train-gal');
+          if (!modal) return;
+          var dialog = modal.querySelector('.train-gal__dialog');
+          var img = document.getElementById('train-gal-img');
+          var title = document.getElementById('train-gal-title');
+          var cur = modal.querySelector('[data-train-gal-cur]');
+          var thumbs = document.getElementById('train-gal-thumbs');
+          var closeBtn = modal.querySelector('.train-gal__close');
+          var prevBtn = modal.querySelector('[data-train-gal-prev]');
+          var nextBtn = modal.querySelector('[data-train-gal-next]');
+          var lastFocus = null;
+          var index = 0;
+          var built = false;
+          var slides = [
+            {
+              src: 'assets/img/train-diploma-spread.jpg?v=1',
+              title: 'Диплом о профессиональной переподготовке «Преподаватель косметик-эстетист по уходу за лицом»'
+            },
+            {
+              src: 'assets/img/train-cert-spread.jpg?v=1',
+              title: 'Удостоверение о повышении квалификации «Преподаватель косметик-эстетист по уходу за лицом»'
+            },
+            {
+              src: 'assets/img/train-diploma-cover.jpg?v=1',
+              title: 'Диплом о профессиональной переподготовке — обложка'
+            },
+            {
+              src: 'assets/img/train-cert-cover.jpg?v=1',
+              title: 'Удостоверение о повышении квалификации — обложка'
+            }
+          ];
+
+          function buildThumbs() {
+            if (built) return;
+            built = true;
+            slides.forEach(function (slide, i) {
+              var b = document.createElement('button');
+              b.type = 'button';
+              b.className = 'train-gal__thumb';
+              b.setAttribute('aria-label', 'Документ ' + (i + 1));
+              var im = document.createElement('img');
+              im.src = slide.src;
+              im.alt = '';
+              b.appendChild(im);
+              b.addEventListener('click', function () { show(i); });
+              thumbs.appendChild(b);
+            });
+          }
+
+          function show(i) {
+            buildThumbs();
+            index = (i + slides.length) % slides.length;
+            var slide = slides[index];
+            img.src = slide.src;
+            img.alt = slide.title;
+            title.textContent = slide.title;
+            cur.textContent = String(index + 1);
+            Array.prototype.forEach.call(thumbs.children, function (b, n) {
+              b.classList.toggle('is-active', n === index);
+              b.setAttribute('aria-current', n === index ? 'true' : 'false');
+            });
+          }
+
+          function open(btn) {
+            lastFocus = btn;
+            show(0);
+            modal.hidden = false;
+            document.documentElement.style.overflow = 'hidden';
+            closeBtn.focus();
+          }
+
+          function close() {
+            modal.hidden = true;
+            img.removeAttribute('src');
+            document.documentElement.style.overflow = '';
+            if (lastFocus) lastFocus.focus();
+          }
+
+          Array.prototype.forEach.call(document.querySelectorAll('[data-train-doc]'), function (btn) {
+            btn.addEventListener('click', function () { open(btn); });
+          });
+
+          prevBtn.addEventListener('click', function () { show(index - 1); });
+          nextBtn.addEventListener('click', function () { show(index + 1); });
+
+          modal.addEventListener('click', function (e) {
+            if (e.target.closest('[data-train-gal-close]')) close();
+          });
+
+          document.addEventListener('keydown', function (e) {
+            if (modal.hidden) return;
+            if (e.key === 'Escape') { close(); return; }
+            if (e.key === 'ArrowLeft') { show(index - 1); return; }
+            if (e.key === 'ArrowRight') { show(index + 1); return; }
+            if (e.key === 'Tab') {
+              var list = Array.prototype.slice.call(dialog.querySelectorAll('button'));
+              var first = list[0];
+              var last = list[list.length - 1];
+              if (e.shiftKey && document.activeElement === first) {
+                e.preventDefault();
+                last.focus();
+              } else if (!e.shiftKey && document.activeElement === last) {
+                e.preventDefault();
+                first.focus();
+              }
+            }
+          });
+
+          var touchX = null;
+          var stage = modal.querySelector('.train-gal__stage');
+          stage.addEventListener('touchstart', function (e) {
+            touchX = e.touches[0].clientX;
+          }, { passive: true });
+          stage.addEventListener('touchend', function (e) {
+            if (touchX === null) return;
+            var dx = e.changedTouches[0].clientX - touchX;
+            touchX = null;
+            if (Math.abs(dx) < 40) return;
+            show(index + (dx < 0 ? 1 : -1));
+          }, { passive: true });
         })();
       </script>
     <section class="section visit" id="contacts">
