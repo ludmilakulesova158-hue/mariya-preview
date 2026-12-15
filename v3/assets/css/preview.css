@@ -2388,11 +2388,15 @@
 .train__top {
   display: grid;
   grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr);
-  gap: clamp(24px, 3.5vw, 48px);
+  grid-template-rows: auto auto;
+  gap: clamp(10px, 1.2vw, 14px) clamp(24px, 3.5vw, 48px);
   align-items: stretch;
 }
 
 .train__intro {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: start;
   min-width: 0;
 }
 
@@ -2433,7 +2437,9 @@
 }
 
 .train__included {
-  margin-top: clamp(20px, 2.2vw, 28px);
+  grid-column: 1;
+  grid-row: 2;
+  min-width: 0;
   padding: clamp(20px, 2.2vw, 28px);
   border-radius: 24px;
   background: var(--accent);
@@ -2493,9 +2499,11 @@
 }
 
 .train__photos {
+  grid-column: 2;
+  grid-row: 1 / span 2;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-template-rows: repeat(2, 1fr);
+  grid-template-rows: subgrid;
   gap: clamp(10px, 1.2vw, 14px);
   min-width: 0;
   min-height: 0;
@@ -2559,13 +2567,13 @@
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: var(--brand-blue);
+  background: var(--accent);
   color: #ffffff;
 }
 
 .train__bonus-icon svg {
-  width: 20px;
-  height: 20px;
+  width: 26px;
+  height: 26px;
 }
 
 .train__bonus-body {
@@ -3116,6 +3124,12 @@
     gap: 22px;
   }
 
+  .train__intro,
+  .train__included {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
   .train__included {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -3143,6 +3157,8 @@
   }
 
   .train__photos {
+    grid-column: auto;
+    grid-row: auto;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-template-rows: none;
     gap: clamp(10px, 1.2vw, 14px);
