@@ -1431,6 +1431,38 @@
   mask-image: linear-gradient(270deg, #000 0 78%, transparent 100%);
 }
 
+.about__name-frame {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.about__name-frame::before,
+.about__name-frame::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 46%;
+  height: 14px;
+  border-bottom: 1px solid var(--brand-blue);
+}
+
+.about__name-frame::before {
+  left: 0;
+  border-left: 1px solid var(--brand-blue);
+  border-bottom-left-radius: inherit;
+  -webkit-mask-image: linear-gradient(90deg, #000 0 78%, transparent 100%);
+  mask-image: linear-gradient(90deg, #000 0 78%, transparent 100%);
+}
+
+.about__name-frame::after {
+  right: 0;
+  border-right: 1px solid var(--brand-blue);
+  border-bottom-right-radius: inherit;
+  -webkit-mask-image: linear-gradient(270deg, #000 0 78%, transparent 100%);
+  mask-image: linear-gradient(270deg, #000 0 78%, transparent 100%);
+}
+
 .about__cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
