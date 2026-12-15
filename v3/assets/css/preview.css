@@ -2407,11 +2407,10 @@
 }
 
 .train__title {
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(2rem, 3.6vw, 3.1rem);
+  font-size: clamp(1.5rem, 3.4vw, 2.9rem);
   font-weight: 700;
-  line-height: 1.08;
-  letter-spacing: -0.01em;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
   color: var(--accent);
 }
 
@@ -2443,10 +2442,9 @@
 
 .train__included-title {
   margin: 0;
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(1.25rem, 1.7vw, 1.55rem);
+  font-size: clamp(1.12rem, 1.5vw, 1.4rem);
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.25;
   color: #ffffff;
 }
 
@@ -2523,10 +2521,9 @@
 
 .train__subtitle {
   margin: clamp(26px, 3vw, 40px) 0 16px;
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(1.4rem, 2.1vw, 1.95rem);
+  font-size: clamp(1.05rem, 1.2vw, 1.25rem);
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.25;
   color: var(--accent);
 }
 
@@ -2577,10 +2574,9 @@
 
 .train__module-title {
   margin: 0;
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: 1.32rem;
+  font-size: 1.12rem;
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.25;
   color: var(--accent);
 }
 
@@ -2637,11 +2633,12 @@
 
 .train__price-label {
   margin: 0;
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(1.05rem, 1.3vw, 1.25rem);
-  font-weight: 600;
-  line-height: 1.2;
-  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  color: var(--ink-soft);
 }
 
 .train__price-row {
@@ -3153,11 +3150,7 @@
   }
 }
 
-@media (max-width: 359px) {
-  .train__title {
-    font-size: 1.8rem;
-  }
-}
+
 
 @media (max-width: 599px) {
   .train__checks {
