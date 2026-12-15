@@ -1162,7 +1162,14 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 380px) minmax(0, 1fr);
   gap: clamp(20px, 2.6vw, 36px);
-  align-items: start;
+  align-items: stretch;
+}
+
+.cosmo__side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
 }
 
 .cosmo__group {
@@ -1234,7 +1241,8 @@
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  align-self: center;
+  flex: 1;
+  min-height: 0;
   margin: 0;
   padding: 20px 20px 0;
   border-radius: 32px;
@@ -1245,11 +1253,12 @@
 .cosmo__media img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 0;
 }
 
 .cosmo__actions {
-  margin-top: clamp(22px, 2.8vw, 34px);
   text-align: center;
 }
 
@@ -1275,15 +1284,26 @@
     gap: 0;
   }
 
-  .cosmo__col {
+  .cosmo__col,
+  .cosmo__side {
     display: contents;
   }
 
   .cosmo__media {
     order: -1;
+    flex: none;
     width: 100%;
     max-width: 300px;
     margin: 0 auto 22px;
+  }
+
+  .cosmo__media img {
+    height: auto;
+  }
+
+  .cosmo__actions {
+    order: 1;
+    margin-top: 22px;
   }
 
   /* на телефоне группы — аккордеон */
