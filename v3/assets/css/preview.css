@@ -2492,6 +2492,49 @@
   height: 11px;
 }
 
+.train__bonus {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.train__bonus-icon {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--brand-blue);
+  color: #ffffff;
+}
+
+.train__bonus-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.train__bonus-body {
+  min-width: 0;
+}
+
+.train__bonus-label {
+  margin: 0;
+  font-size: var(--text-body);
+  font-weight: 700;
+  line-height: 1.35;
+  color: #ffffff;
+}
+
+.train__bonus-text {
+  margin: 2px 0 0;
+  font-size: var(--text-body);
+  line-height: 1.4;
+  font-weight: var(--weight-text);
+  color: rgba(255, 255, 255, 0.86);
+}
+
 .train__photos {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2517,6 +2560,11 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+/* на десктопе кадр с логотипом AMIROVA обрезается по бокам — держим логотип слева */
+.train__photo:first-child img {
+  object-position: 8% 50%;
 }
 
 .train__subtitle {
@@ -3065,6 +3113,11 @@
     grid-row: 1 / span 2;
     align-self: center;
     margin-top: 0;
+  }
+
+  .train__bonus {
+    grid-column: 1 / -1;
+    margin-top: 10px;
   }
 
   .train__photos {
