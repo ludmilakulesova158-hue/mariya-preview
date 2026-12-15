@@ -1348,7 +1348,6 @@
   grid-template-columns: minmax(0, 1fr) 320px;
   gap: clamp(24px, 3vw, 40px);
   align-items: stretch;
-  --about-h: 444px;
 }
 
 .about__person {
@@ -1356,10 +1355,11 @@
   margin: 0;
   width: 320px;
   max-width: 100%;
-  height: var(--about-h);
 }
 
 .about__photo {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
   height: 100%;
@@ -1388,7 +1388,6 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   grid-auto-rows: 1fr;
   gap: clamp(12px, 1.6vw, 18px);
-  height: var(--about-h);
 }
 
 .about__card {
@@ -1553,6 +1552,7 @@
   }
 
   .about__photo {
+    position: static;
     height: auto;
     object-fit: cover;
   }
