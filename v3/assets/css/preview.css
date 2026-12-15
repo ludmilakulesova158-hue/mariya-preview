@@ -2388,7 +2388,7 @@
 .train__top {
   display: grid;
   grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr);
-  grid-template-rows: auto auto;
+  grid-template-rows: 1fr 1fr;
   gap: clamp(10px, 1.2vw, 14px) clamp(24px, 3.5vw, 48px);
   align-items: stretch;
 }
@@ -3121,6 +3121,7 @@
   /* на планшете: верх в одну колонку, фото полосой, программа — аккордеон */
   .train__top {
     grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
     gap: 22px;
   }
 
