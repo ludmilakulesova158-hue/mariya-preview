@@ -83,6 +83,25 @@
     document.dispatchEvent(new CustomEvent('cookie-consent-change', { detail: consent }));
   }
 
+  function sendGoal(goalName) {
+    if (!window.__cookieConsent || !window.__cookieConsent.analytics) return;
+    if (typeof window.ym !== 'function' || !window.YM_COUNTER_ID) return;
+    window.ym(window.YM_COUNTER_ID, 'reachGoal', goalName);
+  }
+
+  function trackOutboundClick(event) {
+    var target = event.target;
+    if (!target || !target.closest) return;
+    var link = target.closest('a[href]');
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    if (/dikidi\.net/i.test(href)) {
+      sendGoal('dikidi_click');
+    } else if (/(?:\/\/|\.)(?:max\.ru|t\.me)(?:\/|$)/i.test(href)) {
+      sendGoal('messenger_click');
+    }
+  }
+
   function showBanner() {
     if (!banner) return;
     banner.hidden = false;
@@ -159,6 +178,7 @@
       showBanner();
     }
 
+    document.addEventListener('click', trackOutboundClick);
     document.addEventListener('click', handleClick);
     document.addEventListener('keydown', function (event) {
       if (event.key === 'Escape') closeSettings();
