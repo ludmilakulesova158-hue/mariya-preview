@@ -3118,7 +3118,7 @@
   min-height: 0;
   padding: clamp(8px, 1.4vw, 14px) clamp(44px, 5vw, 56px);
   border-radius: 14px;
-  background: var(--paper);
+  background: #ffffff;
 }
 
 .train-gal__img {
@@ -3178,7 +3178,7 @@
   padding: 0;
   border: 2px solid transparent;
   border-radius: 8px;
-  background: var(--paper);
+  background: #ffffff;
   overflow: hidden;
   cursor: pointer;
   opacity: 0.72;
