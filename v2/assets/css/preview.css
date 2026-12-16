@@ -3433,3 +3433,10 @@
     height: 40px;
   }
 }
+
+/* Мобильная главная: кнопки героя по центру */
+@media (max-width: 599px) {
+  .hero__actions {
+    justify-content: center;
+  }
+}
