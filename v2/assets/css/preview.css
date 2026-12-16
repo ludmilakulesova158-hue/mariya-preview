@@ -2337,19 +2337,21 @@
 .foot__requisites {
   grid-column: 2;
   grid-row: 1;
-  justify-self: center;
+  justify-self: start;
+  text-align: left;
   white-space: nowrap;
 }
 
 .foot__docs {
   grid-column: 2;
   grid-row: 2;
-  justify-self: center;
+  justify-self: start;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
   gap: 2px;
-  text-align: center;
+  text-align: left;
+  white-space: nowrap;
 }
 
 .foot__doc-link {
@@ -2360,6 +2362,7 @@
   color: inherit;
   font: inherit;
   line-height: 1.4;
+  text-align: left;
   text-decoration: none;
   cursor: pointer;
   transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
@@ -2432,6 +2435,7 @@
     gap: 4px;
     margin-top: 2px;
     text-align: left;
+    white-space: normal;
   }
 
   .foot__copy {

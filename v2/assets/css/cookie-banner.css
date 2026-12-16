@@ -145,11 +145,13 @@
   outline-offset: 3px;
 }
 
-/* Пока баннер не закрыт, кнопка «Наверх» не перекрывает его */
-.cookie-banner-open .to-top {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
+/* На мобильном баннер занимает почти всю ширину — кнопка «Наверх» скрывается под ним */
+@media (max-width: 599px) {
+  .cookie-banner-open .to-top {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
 }
 
 /* Настройки cookie */
