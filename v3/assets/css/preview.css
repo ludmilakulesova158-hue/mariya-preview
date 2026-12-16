@@ -2398,6 +2398,10 @@
     text-align: left;
     white-space: normal;
   }
+
+  .foot__copy {
+    display: none;
+  }
 }
 
 @media (max-width: 899px) {
