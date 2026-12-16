@@ -27,7 +27,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=133">
-  <link rel="stylesheet" href="assets/css/preview.css?v=81">
+  <link rel="stylesheet" href="assets/css/preview.css?v=82">
+  <link rel="stylesheet" href="assets/css/cookie-banner.css?v=1">
 
 </head>
 <body>
@@ -1466,11 +1467,54 @@
         <p class="foot__copy">&copy;&nbsp;2026 Электроэпиляция&nbsp;Марии</p>
         <p class="foot__requisites">Мелихова&nbsp;Мария&nbsp;Сергеевна ИНН&nbsp;771619111463</p>
         <p class="foot__email"><a href="mailto:mariamelihowa@yandex.ru">mariamelihowa@yandex.ru</a></p>
-        <p class="foot__policy">Политика конфиденциальности</p>
+        <div class="foot__docs">
+          <a class="foot__doc-link" href="policy/">Политика&nbsp;в&nbsp;отношении обработки персональных данных</a>
+          <a class="foot__doc-link" href="consent/">Согласие&nbsp;на&nbsp;обработку персональных данных</a>
+          <button class="foot__doc-link" type="button" data-cookie-settings>Настройки cookie</button>
+        </div>
         <p class="foot__legal">Информация на&nbsp;сайте не&nbsp;является публичной офертой</p>
       </div>
     </div>
   </footer>
+
+  <section class="cookie-banner" data-cookie-banner hidden aria-label="Использование файлов cookie">
+    <div class="cookie-banner__text">
+      <p class="cookie-banner__title">Мы используем cookie</p>
+      <p>Необходимые cookie обеспечивают работу Сайта. Аналитические cookie (Яндекс Метрика) включаются только&nbsp;с&nbsp;вашего согласия. Подробнее&nbsp;—&nbsp;в&nbsp;<a href="policy/">Политике&nbsp;в&nbsp;отношении обработки персональных данных</a>.</p>
+    </div>
+    <div class="cookie-banner__actions">
+      <button class="cookie-banner__btn" type="button" data-cookie-action="accept-all">Принять все</button>
+      <button class="cookie-banner__btn cookie-banner__btn--ghost" type="button" data-cookie-action="necessary">Только необходимые</button>
+      <button class="cookie-banner__link-btn" type="button" data-cookie-action="settings">Настроить</button>
+    </div>
+  </section>
+
+  <section class="cookie-settings" data-cookie-settings-panel hidden role="dialog" aria-modal="true" aria-labelledby="cookie-settings-title">
+    <div class="cookie-settings__backdrop" data-cookie-close-settings></div>
+    <div class="cookie-settings__dialog">
+      <button class="cookie-settings__close" type="button" aria-label="Закрыть настройки cookie" data-cookie-close-settings>&times;</button>
+      <h2 class="cookie-settings__title" id="cookie-settings-title">Настройки cookie</h2>
+      <p class="cookie-settings__lead">Необходимые cookie включены всегда. Аналитические вы можете включить или&nbsp;отключить.</p>
+      <div class="cookie-settings__row">
+        <div class="cookie-settings__row-text">
+          <span class="cookie-settings__name">Необходимые cookie</span>
+          <span class="cookie-settings__desc">Всегда включены. Нужны для&nbsp;работы Сайта&nbsp;и&nbsp;запоминания выбора настроек.</span>
+        </div>
+        <span class="cookie-settings__always">Всегда включены</span>
+      </div>
+      <div class="cookie-settings__row">
+        <div class="cookie-settings__row-text">
+          <span class="cookie-settings__name">Аналитические cookie</span>
+          <span class="cookie-settings__desc">Яндекс Метрика&nbsp;с&nbsp;Вебвизором (ООО «ЯНДЕКС», серверы&nbsp;в&nbsp;РФ): статистика посещений&nbsp;и&nbsp;записи действий на&nbsp;страницах. Используются для&nbsp;улучшения Сайта: _ym_*.</span>
+        </div>
+        <label class="cookie-switch" aria-label="Разрешить аналитические cookie">
+          <input type="checkbox" data-cookie-analytics-toggle>
+          <span class="cookie-switch__track" aria-hidden="true"></span>
+        </label>
+      </div>
+      <button class="cookie-banner__btn cookie-settings__save" type="button" data-cookie-action="save">Сохранить</button>
+    </div>
+  </section>
 
   <button class="to-top" type="button" aria-label="Подняться наверх" title="Наверх">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M6 11l6-6 6 6"/></svg>
@@ -1497,6 +1541,7 @@
       });
     })();
   </script>
+  <script src="assets/js/cookie-consent.js?v=1" defer></script>
   <script src="assets/js/app.js?v=5" defer></script>
 </body>
 </html>
